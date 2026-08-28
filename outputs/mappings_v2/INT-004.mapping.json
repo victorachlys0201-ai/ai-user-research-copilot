@@ -1,0 +1,79 @@
+{
+  "interview_id": "INT-004",
+  "participant_id": "SALES-01",
+  "segment": "销售",
+  "source_prompt_version": "extraction-v2",
+  "mappings": [
+    {
+      "candidate_id": "CR-001",
+      "status": "assigned",
+      "requirement_id": "N03",
+      "reason": "候选要求按销售场景组织纪要，区分客户目标、当前方案、关键异议、决策链和下一步，符合N03按会议场景提取对应信息要素并以适合场景的结构呈现纪要的定义和纳入条件（销售会议需要商机、异议和下一步）。",
+      "alternative_requirement_ids": [
+        "N04"
+      ]
+    },
+    {
+      "candidate_id": "CR-002",
+      "status": "assigned",
+      "requirement_id": "N03",
+      "reason": "候选要求内部销售复盘纪要突出机会风险和支持需求，属于按会议场景生成结构化纪要，符合N03定义中根据会议类型提取对应信息要素并以适合场景的结构呈现纪要。",
+      "alternative_requirement_ids": [
+        "N04"
+      ]
+    },
+    {
+      "candidate_id": "CR-003",
+      "status": "assigned",
+      "requirement_id": "N04",
+      "reason": "候选要求单独列出双方任务、负责人和时间，符合N04定义中识别后续任务、负责人和时间要求，属于决策、行动项及负责人提取。",
+      "alternative_requirement_ids": [
+        "N03"
+      ]
+    },
+    {
+      "candidate_id": "CR-004",
+      "status": "assigned",
+      "requirement_id": "N07",
+      "reason": "候选要求行动项在跟进时间提醒，而不只是记录，符合N07定义中会后待办提醒与进度跟踪，纳入条件包括任务临近截止时间时提醒负责人。",
+      "alternative_requirement_ids": [
+        "N04"
+      ]
+    },
+    {
+      "candidate_id": "CR-005",
+      "status": "assigned",
+      "requirement_id": "N07",
+      "reason": "候选要求根据明确时间提醒、补充日期并显示完成状态，属于会后待办提醒与进度跟踪，符合N07定义和纳入条件（查看行动项是否完成）。",
+      "alternative_requirement_ids": [
+        "N04"
+      ]
+    },
+    {
+      "candidate_id": "CR-006",
+      "status": "assigned",
+      "requirement_id": "N09",
+      "reason": "候选要求客户会议结束后自动出现在待处理列表，并自动带入日历中的客户名称和参会人，符合N09定义中从会议平台和日历自动获取会议安排、参与人和会议内容，减少手工上传。",
+      "alternative_requirement_ids": [
+        "N08"
+      ]
+    },
+    {
+      "candidate_id": "CR-007",
+      "status": "assigned",
+      "requirement_id": "N09",
+      "reason": "候选要求自动进入待处理列表需用户确认，且允许跳过非正式会议，属于N09的边界条件或异常处理，主要目标仍是自动接入会议和日历，符合N09定义。",
+      "alternative_requirement_ids": [
+        "N08"
+      ]
+    }
+  ],
+  "excluded_candidate_ids": [],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "mapping-v2",
+    "elapsed_ms": 4824,
+    "attempt_count": 1
+  }
+}

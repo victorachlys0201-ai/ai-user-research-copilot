@@ -1,0 +1,139 @@
+{
+  "question": "哪些用户希望把会议结果同步到外部业务系统？给出人数和证据。",
+  "plan": {
+    "route": "combined",
+    "requirement_ids": [
+      "N08"
+    ],
+    "tool_calls": [
+      {
+        "tool_name": "aggregate_requirements",
+        "operation": "requirement_counts",
+        "requirement_ids": [
+          "N08"
+        ],
+        "segments": [],
+        "value": null,
+        "query": null,
+        "top_k": 3
+      },
+      {
+        "tool_name": "search_evidence",
+        "operation": null,
+        "requirement_ids": [
+          "N08"
+        ],
+        "segments": [],
+        "value": null,
+        "query": "哪些用户希望把会议结果同步到外部业务系统？",
+        "top_k": 12
+      }
+    ],
+    "reasoning_summary": "问题要求统计人数并给出用户原声证据，属于combined场景，先统计N08的独立用户数，再检索相关证据。"
+  },
+  "tool_results": [
+    {
+      "tool_name": "aggregate_requirements",
+      "operation": "requirement_counts",
+      "items": [
+        {
+          "requirement_id": "N08",
+          "requirement_name": "任务和客户信息同步至业务系统",
+          "distinct_participants": 4,
+          "mention_count": 5,
+          "coverage_numerator": 4,
+          "coverage_denominator": 12,
+          "coverage_rate": 0.3333
+        }
+      ],
+      "calculation_scope": {
+        "interviews": 12,
+        "participants": 12,
+        "review_policy": "为验证后端闭环，暂将证据有效的待审核候选视为demo已确认；正式产品必须由用户确认、修改或驳回。"
+      }
+    },
+    {
+      "tool_name": "search_evidence",
+      "query": "哪些用户希望把会议结果同步到外部业务系统？",
+      "requirement_ids": [
+        "N08"
+      ],
+      "segments": [],
+      "top_k": 12,
+      "items": [
+        {
+          "requirement_id": "N08",
+          "requirement_name": "任务和客户信息同步至业务系统",
+          "interview_id": "INT-003",
+          "participant_id": "PM-03",
+          "segment": "产品经理",
+          "candidate_id": "CR-003",
+          "quote": "我不希望再维护一套新的任务系统。确认过的行动项应该同步到我们现有的任务工具，带上来源会议和负责人。任务状态可以在原来的系统里更新，会议纪要这边只要能关联回来，不要两边各改一遍。",
+          "start_char": 477,
+          "end_char": 565,
+          "retrieval_score": 16.0
+        },
+        {
+          "requirement_id": "N08",
+          "requirement_name": "任务和客户信息同步至业务系统",
+          "interview_id": "INT-006",
+          "participant_id": "SALES-03",
+          "segment": "销售",
+          "candidate_id": "CR-002",
+          "quote": "有价值的信息最后还是要进客户档案。客户的新需求、异议、续约条件和我们承诺的下一步，如果能在我确认后同步过去，就不用再复制。现在个人笔记、会议纪要和客户系统里经常是三个版本。",
+          "start_char": 263,
+          "end_char": 349,
+          "retrieval_score": 15.0
+        },
+        {
+          "requirement_id": "N08",
+          "requirement_name": "任务和客户信息同步至业务系统",
+          "interview_id": "INT-001",
+          "participant_id": "PM-01",
+          "segment": "产品经理",
+          "candidate_id": "CR-004",
+          "quote": "纪要整理完以后，我还要把行动项重新录入项目管理工具，补负责人、截止时间和关联需求。重复录入很浪费时间，而且经常出现纪要改了、任务系统里却没同步的情况。如果确认后的行动项能直接进入现有任务列表，会顺很多。",
+          "start_char": 621,
+          "end_char": 722,
+          "retrieval_score": 13.0
+        },
+        {
+          "requirement_id": "N08",
+          "requirement_name": "任务和客户信息同步至业务系统",
+          "interview_id": "INT-005",
+          "participant_id": "SALES-02",
+          "segment": "销售",
+          "candidate_id": "CR-003",
+          "quote": "复盘确认后的改进项如果还要手工复制两遍，很容易漏。我希望客户相关信息进客户档案，团队动作进任务列表，至少减少重复录入。",
+          "start_char": 587,
+          "end_char": 646,
+          "retrieval_score": 10.0
+        }
+      ]
+    }
+  ],
+  "answer": "N08「任务和客户信息同步至业务系统」：4/12名，覆盖率33.3%，共5次有效提及。\n检索到4条独立受访者证据：\n- PM-03（产品经理，INT-003，N08「任务和客户信息同步至业务系统」）：“我不希望再维护一套新的任务系统。确认过的行动项应该同步到我们现有的任务工具，带上来源会议和负责人。任务状态可以在原来的系统里更新，会议纪要这边只要能关联回来，不要两边各改一遍。”\n- SALES-03（销售，INT-006，N08「任务和客户信息同步至业务系统」）：“有价值的信息最后还是要进客户档案。客户的新需求、异议、续约条件和我们承诺的下一步，如果能在我确认后同步过去，就不用再复制。现在个人笔记、会议纪要和客户系统里经常是三个版本。”\n- PM-01（产品经理，INT-001，N08「任务和客户信息同步至业务系统」）：“纪要整理完以后，我还要把行动项重新录入项目管理工具，补负责人、截止时间和关联需求。重复录入很浪费时间，而且经常出现纪要改了、任务系统里却没同步的情况。如果确认后的行动项能直接进入现有任务列表，会顺很多。”\n- SALES-02（销售，INT-005，N08「任务和客户信息同步至业务系统」）：“复盘确认后的改进项如果还要手工复制两遍，很容易漏。我希望客户相关信息进客户档案，团队动作进任务列表，至少减少重复录入。”",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 2348,
+    "attempt_count": 1
+  }
+}

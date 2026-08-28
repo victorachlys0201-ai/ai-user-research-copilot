@@ -1,0 +1,62 @@
+{
+  "interview_id": "INT-001",
+  "participant_id": "PM-01",
+  "segment": "产品经理",
+  "source_prompt_version": "extraction-v2",
+  "mappings": [
+    {
+      "candidate_id": "CR-001",
+      "status": "assigned",
+      "requirement_id": "N03",
+      "reason": "候选要求区分结论、争议点和待确认项，属于按会议场景提取对应信息要素并以结构化呈现，符合N03定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N04"
+      ]
+    },
+    {
+      "candidate_id": "CR-002",
+      "status": "assigned",
+      "requirement_id": "N04",
+      "reason": "候选明确要求提取任务、负责人和时间，并避免误判，完全符合N04定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N03"
+      ]
+    },
+    {
+      "candidate_id": "CR-003",
+      "status": "assigned",
+      "requirement_id": "N05",
+      "reason": "候选要求从结论追溯到原话和上下文，符合N05定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N06"
+      ]
+    },
+    {
+      "candidate_id": "CR-004",
+      "status": "assigned",
+      "requirement_id": "N08",
+      "reason": "候选要求将行动项同步到项目管理工具，符合N08定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N07"
+      ]
+    },
+    {
+      "candidate_id": "CR-005",
+      "status": "unmatched",
+      "requirement_id": null,
+      "reason": "候选强调准确性和可检查性，但未明确要求返回原话、来源或上下文，也未涉及跨会议查找等具体任务，不符合N05或N06的纳入条件。",
+      "alternative_requirement_ids": [
+        "N05",
+        "N06"
+      ]
+    }
+  ],
+  "excluded_candidate_ids": [],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "mapping-v2",
+    "elapsed_ms": 5163,
+    "attempt_count": 1
+  }
+}

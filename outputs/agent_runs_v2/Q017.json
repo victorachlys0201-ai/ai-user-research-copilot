@@ -1,0 +1,82 @@
+{
+  "question": "用户研究员群体中提及人数最多的需求是什么？",
+  "plan": {
+    "route": "aggregate",
+    "requirement_ids": [],
+    "tool_calls": [
+      {
+        "tool_name": "aggregate_requirements",
+        "operation": "segment_top",
+        "requirement_ids": [],
+        "segments": [
+          "用户研究员"
+        ],
+        "value": null,
+        "query": null,
+        "top_k": 3
+      }
+    ],
+    "reasoning_summary": "问题要求统计用户研究员分群中提及人数最多的需求，属于分群统计，使用aggregate_requirements的segment_top操作。"
+  },
+  "tool_results": [
+    {
+      "tool_name": "aggregate_requirements",
+      "operation": "segment_top",
+      "items": [
+        {
+          "segment": "用户研究员",
+          "requirement_ids": [
+            "N02",
+            "N06",
+            "N12"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "N02",
+              "requirement_name": "专业术语与多语言识别"
+            },
+            {
+              "requirement_id": "N06",
+              "requirement_name": "跨会议内容检索与关联"
+            },
+            {
+              "requirement_id": "N12",
+              "requirement_name": "录音授权、数据保留与删除"
+            }
+          ],
+          "distinct_participants": 2,
+          "segment_participant_count": 3
+        }
+      ],
+      "calculation_scope": {
+        "interviews": 12,
+        "participants": 12,
+        "review_policy": "为验证后端闭环，暂将证据有效的待审核候选视为demo已确认；正式产品必须由用户确认、修改或驳回。"
+      }
+    }
+  ],
+  "answer": "用户研究员群体中并列最高的是N02「专业术语与多语言识别」、N06「跨会议内容检索与关联」、N12「录音授权、数据保留与删除」，均为2/3名。",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 1725,
+    "attempt_count": 1
+  }
+}

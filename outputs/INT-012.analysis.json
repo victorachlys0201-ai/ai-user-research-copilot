@@ -1,0 +1,116 @@
+{
+  "interview_id": "INT-012",
+  "participant_id": "UXR-03",
+  "segment": "用户研究员",
+  "candidate_requirements": [
+    {
+      "candidate_id": "CR-001",
+      "description": "用户需要能够跨不同项目和访谈检索历史研究资料，并返回相关片段，而不是逐个打开文件夹。",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表达了跨项目检索历史研究的需求，并希望返回相关片段，以提高效率。",
+      "evidence": [
+        {
+          "quote": "做新项目时，我希望先查过去有没有研究过相同问题，哪些用户提到过，以及当时的结论后来有没有变化。结果应该跨不同项目和访谈返回相关片段，而不是让我逐个打开文件夹。",
+          "start_char": 235,
+          "end_char": 314,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-002",
+      "description": "用户需要系统能够识别产品术语的新旧名称和同义词，以便历史资料能够被搜索到。",
+      "expression_type": "explicit",
+      "explanation": "受访者明确指出了术语变化导致检索困难的问题，并希望系统能关联新旧名称和同义词。",
+      "evidence": [
+        {
+          "quote": "同一个产品方向几年里会做很多轮研究，产品模块名还会变化。新同事搜索现在的名称，未必能找到两年前使用旧名称的访谈。不同团队对同一个概念也会用不同缩写，历史资料很容易断开。",
+          "start_char": 37,
+          "end_char": 121,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        },
+        {
+          "quote": "访谈发生时要尽量识别正确的产品术语，进入知识库后又要知道新旧名称和同义词的关系。否则原文虽然保存了，实际还是搜不到。",
+          "start_char": 151,
+          "end_char": 209,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-003",
+      "description": "用户需要能够为不同级别的材料（洞察、文字片段、完整原始材料）设置不同的访问权限，并控制分享范围。",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表达了需要分级权限管理和分享控制，以确保材料安全。",
+      "evidence": [
+        {
+          "quote": "不能一概而论。我们可以向业务方分享确认后的洞察，但并不是所有人都能查看原始访谈。某些逐字稿只有研究团队能看，视频可能限制更严格，所以洞察、文字片段和完整原始材料需要分别设置访问范围。",
+          "start_char": 343,
+          "end_char": 434,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        },
+        {
+          "quote": "可以给经过允许的匿名片段，或者由研究员代为核对，不代表要开放整份访谈。分享时系统应该清楚提示接收者会看到哪些内容，避免一个链接意外暴露更多材料。",
+          "start_char": 460,
+          "end_char": 532,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-004",
+      "description": "用户需要系统能够根据同意范围和研究周期管理材料的保存期限，并自动执行保留或删除。",
+      "expression_type": "explicit",
+      "explanation": "受访者明确提出了保存期限管理的需求，并希望系统能自动遵守这些规则。",
+      "evidence": [
+        {
+          "quote": "不同研究的同意范围不同。有的材料可以用于后续相关研究，有的只能用于当期项目。我们需要按照同意范围和研究周期决定保留或删除，不能因为放进知识库就默认永久存在。",
+          "start_char": 552,
+          "end_char": 630,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-005",
+      "description": "用户需要系统在跨项目检索时自动遵守访问范围和保留规则，确保权限不被绕过。",
+      "expression_type": "explicit",
+      "explanation": "受访者明确希望系统在检索时自动应用权限和保留规则，以保证合规。",
+      "evidence": [
+        {
+          "quote": "我希望至少能清楚看到某份材料的访问范围、允许用途和到期时间，并在跨项目检索时自动遵守这些限制。",
+          "start_char": 791,
+          "end_char": 838,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    }
+  ],
+  "blocked_requirement_count": 0,
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "extraction-v2",
+    "elapsed_ms": 5647,
+    "attempt_count": 1
+  }
+}

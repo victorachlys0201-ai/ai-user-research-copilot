@@ -1,0 +1,37 @@
+{
+  "question": "访问权限和数据保留与删除有什么区别？",
+  "plan": {
+    "route": "direct",
+    "requirement_ids": [
+      "N11",
+      "N12"
+    ],
+    "tool_calls": [],
+    "reasoning_summary": "用户询问两个标准需求定义的区别，属于解释标准需求定义，无需调用工具。"
+  },
+  "tool_results": [],
+  "answer": "N11「细粒度访问权限与安全分享」：控制不同角色对原始录音、逐字稿、纪要、洞察和分享链接的访问范围。\nN12「录音授权、数据保留与删除」：管理会议录制和处理授权、数据用途、保存期限、删除及相关治理要求。",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 2120,
+    "attempt_count": 1
+  }
+}

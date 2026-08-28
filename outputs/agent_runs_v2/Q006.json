@@ -1,0 +1,96 @@
+{
+  "question": "谁担心客户会议的原始内容被无关人员看到？",
+  "plan": {
+    "route": "search",
+    "requirement_ids": [
+      "N11"
+    ],
+    "tool_calls": [
+      {
+        "tool_name": "search_evidence",
+        "operation": null,
+        "requirement_ids": [
+          "N11"
+        ],
+        "segments": [],
+        "value": null,
+        "query": "谁担心客户会议的原始内容被无关人员看到？",
+        "top_k": 12
+      }
+    ],
+    "reasoning_summary": "问题询问谁担心以及具体表达，属于原声证据检索，因此使用search_evidence。"
+  },
+  "tool_results": [
+    {
+      "tool_name": "search_evidence",
+      "query": "谁担心客户会议的原始内容被无关人员看到？",
+      "requirement_ids": [
+        "N11"
+      ],
+      "segments": [],
+      "top_k": 12,
+      "items": [
+        {
+          "requirement_id": "N11",
+          "requirement_name": "细粒度访问权限与安全分享",
+          "interview_id": "INT-006",
+          "participant_id": "SALES-03",
+          "segment": "销售",
+          "candidate_id": "CR-004",
+          "quote": "可以分享结论，但原始录音和完整逐字稿不一定能一起开放。有时候我只想让产品看到“客户需要某项权限能力”，不希望分享前后涉及价格的对话。所以分享链接也要清楚它包含的是结论、片段还是全部原文。",
+          "start_char": 484,
+          "end_char": 577,
+          "retrieval_score": 16.0
+        },
+        {
+          "requirement_id": "N11",
+          "requirement_name": "细粒度访问权限与安全分享",
+          "interview_id": "INT-012",
+          "participant_id": "UXR-03",
+          "segment": "用户研究员",
+          "candidate_id": "CR-003",
+          "quote": "可以给经过允许的匿名片段，或者由研究员代为核对，不代表要开放整份访谈。分享时系统应该清楚提示接收者会看到哪些内容，避免一个链接意外暴露更多材料。",
+          "start_char": 460,
+          "end_char": 532,
+          "retrieval_score": 13.0
+        },
+        {
+          "requirement_id": "N11",
+          "requirement_name": "细粒度访问权限与安全分享",
+          "interview_id": "INT-009",
+          "participant_id": "CONSULT-03",
+          "segment": "咨询顾问",
+          "candidate_id": "CR-002",
+          "quote": "客户管理层、外部专家和我们内部顾问能看的内容不一样。比如访谈总结可以给客户项目组，但专家的完整发言可能只允许核心团队查看。工具需要把原始录音、逐字稿、摘要和最终报告分开授权。",
+          "start_char": 238,
+          "end_char": 325,
+          "retrieval_score": 12.0
+        }
+      ]
+    }
+  ],
+  "answer": "检索到3条独立受访者证据：\n- SALES-03（销售，INT-006，N11「细粒度访问权限与安全分享」）：“可以分享结论，但原始录音和完整逐字稿不一定能一起开放。有时候我只想让产品看到“客户需要某项权限能力”，不希望分享前后涉及价格的对话。所以分享链接也要清楚它包含的是结论、片段还是全部原文。”\n- UXR-03（用户研究员，INT-012，N11「细粒度访问权限与安全分享」）：“可以给经过允许的匿名片段，或者由研究员代为核对，不代表要开放整份访谈。分享时系统应该清楚提示接收者会看到哪些内容，避免一个链接意外暴露更多材料。”\n- CONSULT-03（咨询顾问，INT-009，N11「细粒度访问权限与安全分享」）：“客户管理层、外部专家和我们内部顾问能看的内容不一样。比如访谈总结可以给客户项目组，但专家的完整发言可能只允许核心团队查看。工具需要把原始录音、逐字稿、摘要和最终报告分开授权。”",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 1953,
+    "attempt_count": 1
+  }
+}

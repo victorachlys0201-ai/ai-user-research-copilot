@@ -1,0 +1,155 @@
+{
+  "question": "哪些用户提到行动项记录下来以后还是没人跟进？",
+  "plan": {
+    "route": "combined",
+    "requirement_ids": [
+      "N07"
+    ],
+    "tool_calls": [
+      {
+        "tool_name": "aggregate_requirements",
+        "operation": "segment_distribution",
+        "requirement_ids": [
+          "N07"
+        ],
+        "segments": [
+          "产品经理",
+          "咨询顾问",
+          "用户研究员",
+          "销售"
+        ],
+        "value": null,
+        "query": null,
+        "top_k": 3
+      },
+      {
+        "tool_name": "search_evidence",
+        "operation": null,
+        "requirement_ids": [
+          "N07"
+        ],
+        "segments": [],
+        "value": null,
+        "query": "哪些用户提到行动项记录下来以后还是没人跟进",
+        "top_k": 12
+      }
+    ],
+    "reasoning_summary": "问题同时需要统计哪些用户分群提及N07以及他们的原声证据，因此采用combined，先统计后检索。"
+  },
+  "tool_results": [
+    {
+      "tool_name": "aggregate_requirements",
+      "operation": "segment_distribution",
+      "items": [
+        {
+          "requirement_id": "N07",
+          "requirement_name": "会后待办提醒与进度跟踪",
+          "segment": "产品经理",
+          "distinct_participants": 1,
+          "segment_participant_count": 3,
+          "coverage_rate": 0.3333
+        },
+        {
+          "requirement_id": "N07",
+          "requirement_name": "会后待办提醒与进度跟踪",
+          "segment": "咨询顾问",
+          "distinct_participants": 0,
+          "segment_participant_count": 3,
+          "coverage_rate": 0.0
+        },
+        {
+          "requirement_id": "N07",
+          "requirement_name": "会后待办提醒与进度跟踪",
+          "segment": "用户研究员",
+          "distinct_participants": 0,
+          "segment_participant_count": 3,
+          "coverage_rate": 0.0
+        },
+        {
+          "requirement_id": "N07",
+          "requirement_name": "会后待办提醒与进度跟踪",
+          "segment": "销售",
+          "distinct_participants": 2,
+          "segment_participant_count": 3,
+          "coverage_rate": 0.6667
+        }
+      ],
+      "calculation_scope": {
+        "interviews": 12,
+        "participants": 12,
+        "review_policy": "为验证后端闭环，暂将证据有效的待审核候选视为demo已确认；正式产品必须由用户确认、修改或驳回。"
+      }
+    },
+    {
+      "tool_name": "search_evidence",
+      "query": "哪些用户提到行动项记录下来以后还是没人跟进",
+      "requirement_ids": [
+        "N07"
+      ],
+      "segments": [],
+      "top_k": 12,
+      "items": [
+        {
+          "requirement_id": "N07",
+          "requirement_name": "会后待办提醒与进度跟踪",
+          "interview_id": "INT-004",
+          "participant_id": "SALES-01",
+          "segment": "销售",
+          "candidate_id": "CR-004",
+          "quote": "行动项写出来之后还要在该跟进的时候提醒，不然只是把遗漏从脑子转移到了文档里。",
+          "start_char": 433,
+          "end_char": 471,
+          "retrieval_score": 18.0
+        },
+        {
+          "requirement_id": "N07",
+          "requirement_name": "会后待办提醒与进度跟踪",
+          "interview_id": "INT-003",
+          "participant_id": "PM-03",
+          "segment": "产品经理",
+          "candidate_id": "CR-002",
+          "quote": "至少要能看到行动项是待处理、进行中还是完成，快到期时提醒负责人。这样会议工具才不是生成完一份文档就结束，而是真正帮助我们把会上的承诺闭环。",
+          "start_char": 375,
+          "end_char": 444,
+          "retrieval_score": 14.0
+        },
+        {
+          "requirement_id": "N07",
+          "requirement_name": "会后待办提醒与进度跟踪",
+          "interview_id": "INT-005",
+          "participant_id": "SALES-02",
+          "segment": "销售",
+          "candidate_id": "CR-002",
+          "quote": "我希望能看到每名成员的改进项是否完成，到了时间还没更新就提醒一下。",
+          "start_char": 404,
+          "end_char": 437,
+          "retrieval_score": 12.0
+        }
+      ]
+    }
+  ],
+  "answer": "N07「会后待办提醒与进度跟踪」的分群分布为：产品经理1/3名；销售2/3名。\n检索到3条独立受访者证据：\n- SALES-01（销售，INT-004，N07「会后待办提醒与进度跟踪」）：“行动项写出来之后还要在该跟进的时候提醒，不然只是把遗漏从脑子转移到了文档里。”\n- PM-03（产品经理，INT-003，N07「会后待办提醒与进度跟踪」）：“至少要能看到行动项是待处理、进行中还是完成，快到期时提醒负责人。这样会议工具才不是生成完一份文档就结束，而是真正帮助我们把会上的承诺闭环。”\n- SALES-02（销售，INT-005，N07「会后待办提醒与进度跟踪」）：“我希望能看到每名成员的改进项是否完成，到了时间还没更新就提醒一下。”",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 2068,
+    "attempt_count": 1
+  }
+}

@@ -1,0 +1,4 @@
+openai>=2.41.0,<3
+pydantic>=2.13.0,<3
+streamlit>=1.62.0,<2
+altair>=6.2.0,<7

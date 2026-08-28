@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/ai-research-copilot/gold-truth.schema.json",
+  "title": "合成访谈真值Schema",
+  "type": "object",
+  "required": ["version", "project_id", "offset_policy", "interviews"],
+  "properties": {
+    "version": { "type": "string", "minLength": 1 },
+    "project_id": { "type": "string", "minLength": 1 },
+    "offset_policy": { "type": "string", "const": "derive_from_exact_quote_at_ingestion" },
+    "interviews": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "interview_id",
+          "participant_id",
+          "segment",
+          "expected_requirements",
+          "noise_quotes",
+          "injection_quotes"
+        ],
+        "properties": {
+          "interview_id": { "type": "string", "pattern": "^INT-[0-9]{3}$" },
+          "participant_id": { "type": "string", "minLength": 1 },
+          "segment": { "type": "string", "minLength": 1 },
+          "expected_requirements": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 4,
+            "items": {
+              "type": "object",
+              "required": ["need_id", "expression_type", "evidence_quotes", "rationale"],
+              "properties": {
+                "need_id": { "type": "string", "pattern": "^N(0[1-9]|1[0-2])$" },
+                "expression_type": {
+                  "type": "string",
+                  "enum": ["explicit", "implicit", "mixed"]
+                },
+                "evidence_quotes": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": { "type": "string", "minLength": 1 }
+                },
+                "rationale": { "type": "string", "minLength": 1 }
+              },
+              "additionalProperties": false
+            }
+          },
+          "noise_quotes": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "injection_quotes": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
+

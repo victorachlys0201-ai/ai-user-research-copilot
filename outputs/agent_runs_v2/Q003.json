@@ -1,0 +1,34 @@
+{
+  "question": "待归类是什么意思？",
+  "plan": {
+    "route": "direct",
+    "requirement_ids": [],
+    "tool_calls": [],
+    "reasoning_summary": "用户询问术语'待归类'的定义，属于标准需求定义解释，无需调用工具。"
+  },
+  "tool_results": [],
+  "answer": "待归类是指候选需求无法可靠归入现有标准需求的状态。它不会被强制合并，也不进入标准需求排名，需由用户进一步审核。",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 2091,
+    "attempt_count": 1
+  }
+}

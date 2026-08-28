@@ -1,0 +1,142 @@
+{
+  "interview_id": "INT-004",
+  "participant_id": "SALES-01",
+  "segment": "销售",
+  "candidate_requirements": [
+    {
+      "candidate_id": "CR-001",
+      "description": "客户会议纪要需要按销售场景组织，区分客户目标、当前方案、关键异议、决策链和下一步，而不是按时间顺序平铺",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表示客户会议纪要需要按销售场景组织，并指出按时间顺序总结不方便跟进，因此需要按场景结构化。",
+      "evidence": [
+        {
+          "quote": "客户会议应该按销售场景来，至少把客户目标、当前方案、关键异议、决策链和下一步分开。",
+          "start_char": 139,
+          "end_char": 180,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        },
+        {
+          "quote": "如果只是按时间顺序总结，读起来很完整，但不方便我跟进。",
+          "start_char": 207,
+          "end_char": 234,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-002",
+      "description": "内部销售复盘纪要需要突出机会风险和支持需求，而不是按时间顺序总结",
+      "expression_type": "explicit",
+      "explanation": "受访者明确说明内部复盘纪要需要突出机会风险和主管支持需求，与客户会议场景不同。",
+      "evidence": [
+        {
+          "quote": "内部复盘又不一样，要突出机会风险和需要主管支持的地方。",
+          "start_char": 180,
+          "end_char": 207,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-003",
+      "description": "会议纪要需要单独列出双方任务、负责人和时间，以便跟进",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表示需要单独列出任务、负责人和时间，否则容易遗忘。",
+      "evidence": [
+        {
+          "quote": "如果没有单独列出双方任务、负责人和时间，过两天就记不清是谁答应了什么。",
+          "start_char": 309,
+          "end_char": 344,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-004",
+      "description": "行动项需要在跟进时间提醒，而不只是记录在文档中",
+      "expression_type": "explicit",
+      "explanation": "受访者明确要求行动项要有提醒功能，否则记录在文档中仍会遗漏。",
+      "evidence": [
+        {
+          "quote": "行动项写出来之后还要在该跟进的时候提醒，不然只是把遗漏从脑子转移到了文档里。",
+          "start_char": 433,
+          "end_char": 471,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-005",
+      "description": "提醒功能需要支持根据明确时间提醒，无时间的行动项可补充日期，并显示完成状态",
+      "expression_type": "explicit",
+      "explanation": "受访者明确描述了提醒功能的具体要求：基于时间提醒、补充日期、查看完成状态。",
+      "evidence": [
+        {
+          "quote": "第一版不用特别复杂，能根据明确时间提醒就行。没有时间的行动项，可以让我补一个日期。最好还能看到哪些已经完成、哪些还没处理，至少不要每次都重新翻纪要。",
+          "start_char": 493,
+          "end_char": 567,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-006",
+      "description": "客户会议结束后应自动出现在待处理列表，并自动带入日历中的客户名称和参会人，减少手动操作",
+      "expression_type": "explicit",
+      "explanation": "受访者明确希望会议自动进入待处理列表并带入日历信息，以减少手动操作。",
+      "evidence": [
+        {
+          "quote": "我希望客户会议结束后自动出现在待处理列表里，日历中的客户名称和参会人也能带过来。",
+          "start_char": 642,
+          "end_char": 682,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-007",
+      "description": "自动进入待处理列表需要用户确认，且允许跳过非正式会议",
+      "expression_type": "explicit",
+      "explanation": "受访者明确要求自动进入时需确认，并希望跳过非正式会议，只处理正式客户会。",
+      "evidence": [
+        {
+          "quote": "可以让我点一下确认。我不是要求所有会议都自动生成，只是不想重复搬文件。内部闲聊我可以跳过，正式客户会再开始处理。",
+          "start_char": 709,
+          "end_char": 765,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    }
+  ],
+  "blocked_requirement_count": 0,
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "extraction-v2",
+    "elapsed_ms": 5194,
+    "attempt_count": 1
+  }
+}

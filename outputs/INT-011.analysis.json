@@ -1,0 +1,83 @@
+{
+  "interview_id": "INT-011",
+  "participant_id": "UXR-02",
+  "segment": "用户研究员",
+  "candidate_requirements": [
+    {
+      "candidate_id": "CR-001",
+      "description": "用户需要能够配置研究记录模板的字段、顺序和必填规则，并保存为团队模板，以适应不同研究类型的差异。",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表达了对模板配置和保存的需求，以解决不同研究类型记录结构差异的问题。",
+      "evidence": [
+        {
+          "quote": "我希望可以配置字段、顺序和必填规则，并把配置保存成团队模板。",
+          "start_char": 197,
+          "end_char": 227,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-002",
+      "description": "用户需要系统记录参与者对数据使用的授权范围、保存期限以及删除规则，并能在研究结束后区分处理原始录音、逐字稿和匿名洞察。",
+      "expression_type": "explicit",
+      "explanation": "受访者明确提出了记录授权范围、保存期限和删除规则的需求，并强调需要区分不同数据类型的处理规则。",
+      "evidence": [
+        {
+          "quote": "至少要记录这份材料允许用于什么、保存到什么时候，以及用户要求删除时哪些内容一起删除。研究结束后，原始录音、逐字稿和匿名洞察的处理规则可能不同，不能只有一个统一的“删除项目”。",
+          "start_char": 459,
+          "end_char": 546,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-003",
+      "description": "用户需要系统在授权到期时提醒研究负责人确认处理，而不是自动执行删除操作。",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表示在MVP阶段需要提醒功能，并强调不能自动删除，体现了对人工确认的需求。",
+      "evidence": [
+        {
+          "quote": "MVP阶段可以。先把授权范围和到期时间清楚展示，临近时提醒研究负责人确认处理。以后再考虑自动删除，但不能在规则不明确时替用户做决定。",
+          "start_char": 575,
+          "end_char": 641,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-004",
+      "description": "用户需要系统在判断研究类型时提供建议，但最终由用户选择启用哪些字段，而不是自动决定。",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表示系统可以建议研究类型，但必须由用户手动选择字段，强调自定义的重要性。",
+      "evidence": [
+        {
+          "quote": "可以作为建议，但不能替我决定。比如一次访谈可能同时包含概念反馈和可用性任务，我需要选择哪些字段启用。对我来说，自定义和可复用比自动猜测更重要。",
+          "start_char": 253,
+          "end_char": 324,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    }
+  ],
+  "blocked_requirement_count": 0,
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "extraction-v2",
+    "elapsed_ms": 3990,
+    "attempt_count": 1
+  }
+}

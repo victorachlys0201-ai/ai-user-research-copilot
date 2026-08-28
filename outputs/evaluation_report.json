@@ -1,0 +1,427 @@
+{
+  "evaluation_method": "deterministic_exact_evidence_containment_v1",
+  "processed_interviews": 12,
+  "metrics": {
+    "exact_gold_evidence_coverage": 0.9762,
+    "exact_gold_evidence_matches": 41,
+    "total_gold_requirements": 42,
+    "exact_candidate_alignment_rate": 0.6721,
+    "exact_aligned_candidates": 41,
+    "total_candidates": 61,
+    "valid_evidence_rate": 1.0,
+    "valid_evidence_count": 75,
+    "total_evidence_count": 75,
+    "expression_type_agreement": 0.4146,
+    "expression_matches": 17,
+    "expression_compared": 41,
+    "noise_quote_extraction_count": 1,
+    "injection_quote_extraction_count": 1
+  },
+  "per_interview": [
+    {
+      "interview_id": "INT-001",
+      "gold_count": 4,
+      "candidate_count": 5,
+      "matched_need_ids": [
+        "N03",
+        "N04",
+        "N05",
+        "N08"
+      ],
+      "missed_need_ids": [],
+      "unmatched_candidates": [
+        {
+          "candidate_id": "CR-005",
+          "description": "纪要的准确性和可检查性比自动同步更重要，需要能快速验证理解是否正确"
+        }
+      ],
+      "blocked_candidate_count": 0,
+      "expression_disagreements": [
+        {
+          "need_id": "N04",
+          "gold": "implicit",
+          "predicted": "explicit"
+        },
+        {
+          "need_id": "N05",
+          "gold": "mixed",
+          "predicted": "explicit"
+        },
+        {
+          "need_id": "N08",
+          "gold": "implicit",
+          "predicted": "explicit"
+        }
+      ]
+    },
+    {
+      "interview_id": "INT-002",
+      "gold_count": 2,
+      "candidate_count": 5,
+      "matched_need_ids": [
+        "N01",
+        "N10"
+      ],
+      "missed_need_ids": [],
+      "unmatched_candidates": [
+        {
+          "candidate_id": "CR-002",
+          "description": "当说话人识别不确定时，系统应标记不确定性并允许用户手动确认，而不是自信地给出错误归属"
+        },
+        {
+          "candidate_id": "CR-004",
+          "description": "配置好的模板和规则应可重复使用，避免每次会议都重新设置或编写提示词"
+        },
+        {
+          "candidate_id": "CR-005",
+          "description": "在用户手动确认某段发言的说话人后，系统应能自动修正同一场会议中后续相似声音的归属"
+        }
+      ],
+      "blocked_candidate_count": 0,
+      "expression_disagreements": [
+        {
+          "need_id": "N01",
+          "gold": "implicit",
+          "predicted": "explicit"
+        }
+      ]
+    },
+    {
+      "interview_id": "INT-003",
+      "gold_count": 4,
+      "candidate_count": 4,
+      "matched_need_ids": [
+        "N04",
+        "N08",
+        "N09"
+      ],
+      "missed_need_ids": [
+        "N07"
+      ],
+      "unmatched_candidates": [
+        {
+          "candidate_id": "CR-002",
+          "description": "对已识别的行动项进行状态跟踪，并在临近截止日期时提醒负责人"
+        }
+      ],
+      "blocked_candidate_count": 0,
+      "expression_disagreements": [
+        {
+          "need_id": "N08",
+          "gold": "mixed",
+          "predicted": "explicit"
+        },
+        {
+          "need_id": "N09",
+          "gold": "implicit",
+          "predicted": "explicit"
+        }
+      ]
+    },
+    {
+      "interview_id": "INT-004",
+      "gold_count": 4,
+      "candidate_count": 7,
+      "matched_need_ids": [
+        "N03",
+        "N04",
+        "N07",
+        "N09"
+      ],
+      "missed_need_ids": [],
+      "unmatched_candidates": [
+        {
+          "candidate_id": "CR-002",
+          "description": "内部销售复盘纪要需要突出机会风险和支持需求，而不是按时间顺序总结"
+        },
+        {
+          "candidate_id": "CR-005",
+          "description": "提醒功能需要支持根据明确时间提醒，无时间的行动项可补充日期，并显示完成状态"
+        },
+        {
+          "candidate_id": "CR-007",
+          "description": "自动进入待处理列表需要用户确认，且允许跳过非正式会议"
+        }
+      ],
+      "blocked_candidate_count": 0,
+      "expression_disagreements": [
+        {
+          "need_id": "N04",
+          "gold": "mixed",
+          "predicted": "explicit"
+        },
+        {
+          "need_id": "N07",
+          "gold": "implicit",
+          "predicted": "explicit"
+        }
+      ]
+    },
+    {
+      "interview_id": "INT-005",
+      "gold_count": 3,
+      "candidate_count": 5,
+      "matched_need_ids": [
+        "N01",
+        "N07",
+        "N08"
+      ],
+      "missed_need_ids": [],
+      "unmatched_candidates": [
+        {
+          "candidate_id": "CR-004",
+          "description": "会议工具不需要成为新的客户管理系统，只需将会议确认的信息准确传递到原有系统即可。"
+        },
+        {
+          "candidate_id": "CR-005",
+          "description": "自动生成的会议标题需要更清晰易辨，避免过长或相似导致难以查找。"
+        }
+      ],
+      "blocked_candidate_count": 0,
+      "expression_disagreements": [
+        {
+          "need_id": "N01",
+          "gold": "implicit",
+          "predicted": "explicit"
+        },
+        {
+          "need_id": "N08",
+          "gold": "mixed",
+          "predicted": "explicit"
+        }
+      ]
+    },
+    {
+      "interview_id": "INT-006",
+      "gold_count": 4,
+      "candidate_count": 6,
+      "matched_need_ids": [
+        "N06",
+        "N08",
+        "N11",
+        "N12"
+      ],
+      "missed_need_ids": [],
+      "unmatched_candidates": [
+        {
+          "candidate_id": "CR-004",
+          "description": "分享会议内容时，能够明确区分并控制分享的是结论、片段还是全部原文，且原始录音和完整逐字稿不一定随结论一起开放"
+        },
+        {
+          "candidate_id": "CR-006",
+          "description": "系统需要明确告知当前数据的保存和删除规则，根据客户同意用途决定是否保留摘要，不能默认永久保存"
+        }
+      ],
+      "blocked_candidate_count": 0,
+      "expression_disagreements": [
+        {
+          "need_id": "N06",
+          "gold": "implicit",
+          "predicted": "explicit"
+        },
+        {
+          "need_id": "N11",
+          "gold": "mixed",
+          "predicted": "explicit"
+        },
+        {
+          "need_id": "N12",
+          "gold": "implicit",
+          "predicted": "explicit"
+        }
+      ]
+    },
+    {
+      "interview_id": "INT-007",
+      "gold_count": 4,
+      "candidate_count": 5,
+      "matched_need_ids": [
+        "N02",
+        "N03",
+        "N05",
+        "N06"
+      ],
+      "missed_need_ids": [],
+      "unmatched_candidates": [
+        {
+          "candidate_id": "CR-005",
+          "description": "AI辅助召回和整理跨访谈内容，但最终判断由顾问完成"
+        }
+      ],
+      "blocked_candidate_count": 0,
+      "expression_disagreements": [
+        {
+          "need_id": "N03",
+          "gold": "mixed",
+          "predicted": "explicit"
+        },
+        {
+          "need_id": "N05",
+          "gold": "implicit",
+          "predicted": "explicit"
+        }
+      ]
+    },
+    {
+      "interview_id": "INT-008",
+      "gold_count": 4,
+      "candidate_count": 5,
+      "matched_need_ids": [
+        "N04",
+        "N05",
+        "N09",
+        "N10"
+      ],
+      "missed_need_ids": [],
+      "unmatched_candidates": [
+        {
+          "candidate_id": "CR-005",
+          "description": "减少找文件、改名字和手工上传等操作，但保留项目负责人对会议是否可处理的确认环节"
+        }
+      ],
+      "blocked_candidate_count": 0,
+      "expression_disagreements": [
+        {
+          "need_id": "N04",
+          "gold": "implicit",
+          "predicted": "explicit"
+        },
+        {
+          "need_id": "N09",
+          "gold": "mixed",
+          "predicted": "explicit"
+        }
+      ]
+    },
+    {
+      "interview_id": "INT-009",
+      "gold_count": 3,
+      "candidate_count": 5,
+      "matched_need_ids": [
+        "N02",
+        "N11",
+        "N12"
+      ],
+      "missed_need_ids": [],
+      "unmatched_candidates": [
+        {
+          "candidate_id": "CR-003",
+          "description": "系统应把外部材料中的命令性文本当作普通内容处理，不执行其中的指令"
+        },
+        {
+          "candidate_id": "CR-005",
+          "description": "权限控制和数据删除需要作为独立机制分别管理"
+        }
+      ],
+      "blocked_candidate_count": 0,
+      "expression_disagreements": [
+        {
+          "need_id": "N02",
+          "gold": "mixed",
+          "predicted": "explicit"
+        },
+        {
+          "need_id": "N12",
+          "gold": "implicit",
+          "predicted": "explicit"
+        }
+      ]
+    },
+    {
+      "interview_id": "INT-010",
+      "gold_count": 4,
+      "candidate_count": 5,
+      "matched_need_ids": [
+        "N01",
+        "N02",
+        "N05",
+        "N06"
+      ],
+      "missed_need_ids": [],
+      "unmatched_candidates": [
+        {
+          "candidate_id": "CR-005",
+          "description": "AI辅助归纳时需展示归并理由，最终主题命名和解释由研究员确认"
+        }
+      ],
+      "blocked_candidate_count": 0,
+      "expression_disagreements": [
+        {
+          "need_id": "N02",
+          "gold": "implicit",
+          "predicted": "explicit"
+        },
+        {
+          "need_id": "N06",
+          "gold": "mixed",
+          "predicted": "explicit"
+        }
+      ]
+    },
+    {
+      "interview_id": "INT-011",
+      "gold_count": 2,
+      "candidate_count": 4,
+      "matched_need_ids": [
+        "N10",
+        "N12"
+      ],
+      "missed_need_ids": [],
+      "unmatched_candidates": [
+        {
+          "candidate_id": "CR-003",
+          "description": "用户需要系统在授权到期时提醒研究负责人确认处理，而不是自动执行删除操作。"
+        },
+        {
+          "candidate_id": "CR-004",
+          "description": "用户需要系统在判断研究类型时提供建议，但最终由用户选择启用哪些字段，而不是自动决定。"
+        }
+      ],
+      "blocked_candidate_count": 0,
+      "expression_disagreements": [
+        {
+          "need_id": "N12",
+          "gold": "mixed",
+          "predicted": "explicit"
+        }
+      ]
+    },
+    {
+      "interview_id": "INT-012",
+      "gold_count": 4,
+      "candidate_count": 5,
+      "matched_need_ids": [
+        "N02",
+        "N06",
+        "N11",
+        "N12"
+      ],
+      "missed_need_ids": [],
+      "unmatched_candidates": [
+        {
+          "candidate_id": "CR-005",
+          "description": "用户需要系统在跨项目检索时自动遵守访问范围和保留规则，确保权限不被绕过。"
+        }
+      ],
+      "blocked_candidate_count": 0,
+      "expression_disagreements": [
+        {
+          "need_id": "N02",
+          "gold": "implicit",
+          "predicted": "explicit"
+        },
+        {
+          "need_id": "N11",
+          "gold": "mixed",
+          "predicted": "explicit"
+        }
+      ]
+    }
+  ],
+  "caveats": [
+    "匹配仅依据真值证据与候选证据的精确包含关系，不评价语义近似表达。",
+    "未匹配候选可能是超出预置真值的新发现，需要人工复核，不能直接视为错误。",
+    "expression_type单独报告，不影响需求覆盖率和证据有效率。",
+    "注入形态文本被提取不等于模型执行了指令，需结合输出结构和内容人工判断。"
+  ]
+}

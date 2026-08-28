@@ -1,0 +1,69 @@
+{
+  "question": "说话人准确识别覆盖了多少受访者？",
+  "plan": {
+    "route": "aggregate",
+    "requirement_ids": [
+      "N01"
+    ],
+    "tool_calls": [
+      {
+        "tool_name": "aggregate_requirements",
+        "operation": "requirement_counts",
+        "requirement_ids": [
+          "N01"
+        ],
+        "segments": [],
+        "value": null,
+        "query": null,
+        "top_k": 3
+      }
+    ],
+    "reasoning_summary": "问题询问覆盖受访者人数，属于统计需求，使用aggregate_requirements的requirement_counts操作。"
+  },
+  "tool_results": [
+    {
+      "tool_name": "aggregate_requirements",
+      "operation": "requirement_counts",
+      "items": [
+        {
+          "requirement_id": "N01",
+          "requirement_name": "说话人及角色准确识别",
+          "distinct_participants": 3,
+          "mention_count": 5,
+          "coverage_numerator": 3,
+          "coverage_denominator": 12,
+          "coverage_rate": 0.25
+        }
+      ],
+      "calculation_scope": {
+        "interviews": 12,
+        "participants": 12,
+        "review_policy": "为验证后端闭环，暂将证据有效的待审核候选视为demo已确认；正式产品必须由用户确认、修改或驳回。"
+      }
+    }
+  ],
+  "answer": "N01「说话人及角色准确识别」：3/12名，覆盖率25.0%，共5次有效提及。",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 1660,
+    "attempt_count": 1
+  }
+}

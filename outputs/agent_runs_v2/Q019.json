@@ -1,0 +1,150 @@
+{
+  "question": "产品经理最常提到哪些需求？请同时给出原始证据。",
+  "plan": {
+    "route": "combined",
+    "requirement_ids": [],
+    "tool_calls": [
+      {
+        "tool_name": "aggregate_requirements",
+        "operation": "segment_top",
+        "requirement_ids": [],
+        "segments": [
+          "产品经理"
+        ],
+        "value": null,
+        "query": null,
+        "top_k": 3
+      },
+      {
+        "tool_name": "search_evidence",
+        "operation": null,
+        "requirement_ids": [],
+        "segments": [
+          "产品经理"
+        ],
+        "value": null,
+        "query": "产品经理最常提到哪些需求",
+        "top_k": 12
+      }
+    ],
+    "reasoning_summary": "问题要求产品经理分群中提及最多的需求及原始证据，需先统计排名，再检索证据。"
+  },
+  "tool_results": [
+    {
+      "tool_name": "aggregate_requirements",
+      "operation": "segment_top",
+      "items": [
+        {
+          "segment": "产品经理",
+          "requirement_ids": [
+            "N04",
+            "N08"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "N04",
+              "requirement_name": "决策、行动项及负责人提取"
+            },
+            {
+              "requirement_id": "N08",
+              "requirement_name": "任务和客户信息同步至业务系统"
+            }
+          ],
+          "distinct_participants": 2,
+          "segment_participant_count": 3
+        }
+      ],
+      "calculation_scope": {
+        "interviews": 12,
+        "participants": 12,
+        "review_policy": "为验证后端闭环，暂将证据有效的待审核候选视为demo已确认；正式产品必须由用户确认、修改或驳回。"
+      }
+    },
+    {
+      "tool_name": "search_evidence",
+      "query": "产品经理最常提到哪些需求",
+      "requirement_ids": [
+        "N04",
+        "N08"
+      ],
+      "segments": [
+        "产品经理"
+      ],
+      "top_k": 12,
+      "items": [
+        {
+          "requirement_id": "N08",
+          "requirement_name": "任务和客户信息同步至业务系统",
+          "interview_id": "INT-001",
+          "participant_id": "PM-01",
+          "segment": "产品经理",
+          "candidate_id": "CR-004",
+          "quote": "纪要整理完以后，我还要把行动项重新录入项目管理工具，补负责人、截止时间和关联需求。重复录入很浪费时间，而且经常出现纪要改了、任务系统里却没同步的情况。如果确认后的行动项能直接进入现有任务列表，会顺很多。",
+          "start_char": 621,
+          "end_char": 722,
+          "retrieval_score": 6.99
+        },
+        {
+          "requirement_id": "N04",
+          "requirement_name": "决策、行动项及负责人提取",
+          "interview_id": "INT-001",
+          "participant_id": "PM-01",
+          "segment": "产品经理",
+          "candidate_id": "CR-002",
+          "quote": "最麻烦的是负责人和时间经常散落在对话里，比如有人说“那这个我回去问一下”，但纪要只记了“需要确认”。到下周大家才发现根本没人知道是谁负责，也没有截止时间。我希望它能把任务、负责人和时间单独列出来，但别把讨论中的假设误判成已经确定的任务。",
+          "start_char": 351,
+          "end_char": 469,
+          "retrieval_score": 6.0
+        },
+        {
+          "requirement_id": "N04",
+          "requirement_name": "决策、行动项及负责人提取",
+          "interview_id": "INT-003",
+          "participant_id": "PM-03",
+          "segment": "产品经理",
+          "candidate_id": "CR-001",
+          "quote": "先把会议里真正确定的任务识别出来，包括谁负责、什么时候完成，以及依赖谁。讨论里经常出现“可以考虑”“可能需要”，这些不能都算任务。只有明确承诺过的内容，才应该进入行动项。",
+          "start_char": 155,
+          "end_char": 240,
+          "retrieval_score": 4.0
+        },
+        {
+          "requirement_id": "N08",
+          "requirement_name": "任务和客户信息同步至业务系统",
+          "interview_id": "INT-003",
+          "participant_id": "PM-03",
+          "segment": "产品经理",
+          "candidate_id": "CR-003",
+          "quote": "我不希望再维护一套新的任务系统。确认过的行动项应该同步到我们现有的任务工具，带上来源会议和负责人。任务状态可以在原来的系统里更新，会议纪要这边只要能关联回来，不要两边各改一遍。",
+          "start_char": 477,
+          "end_char": 565,
+          "retrieval_score": 1.99
+        }
+      ]
+    }
+  ],
+  "answer": "产品经理群体中并列最高的是N04「决策、行动项及负责人提取」、N08「任务和客户信息同步至业务系统」，均为2/3名。\n检索到4条独立受访者证据：\n- PM-01（产品经理，INT-001，N08「任务和客户信息同步至业务系统」）：“纪要整理完以后，我还要把行动项重新录入项目管理工具，补负责人、截止时间和关联需求。重复录入很浪费时间，而且经常出现纪要改了、任务系统里却没同步的情况。如果确认后的行动项能直接进入现有任务列表，会顺很多。”\n- PM-01（产品经理，INT-001，N04「决策、行动项及负责人提取」）：“最麻烦的是负责人和时间经常散落在对话里，比如有人说“那这个我回去问一下”，但纪要只记了“需要确认”。到下周大家才发现根本没人知道是谁负责，也没有截止时间。我希望它能把任务、负责人和时间单独列出来，但别把讨论中的假设误判成已经确定的任务。”\n- PM-03（产品经理，INT-003，N04「决策、行动项及负责人提取」）：“先把会议里真正确定的任务识别出来，包括谁负责、什么时候完成，以及依赖谁。讨论里经常出现“可以考虑”“可能需要”，这些不能都算任务。只有明确承诺过的内容，才应该进入行动项。”\n- PM-03（产品经理，INT-003，N08「任务和客户信息同步至业务系统」）：“我不希望再维护一套新的任务系统。确认过的行动项应该同步到我们现有的任务工具，带上来源会议和负责人。任务状态可以在原来的系统里更新，会议纪要这边只要能关联回来，不要两边各改一遍。”",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 2289,
+    "attempt_count": 1
+  }
+}

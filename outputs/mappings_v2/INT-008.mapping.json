@@ -1,0 +1,61 @@
+{
+  "interview_id": "INT-008",
+  "participant_id": "CONSULT-02",
+  "segment": "咨询顾问",
+  "source_prompt_version": "extraction-v2",
+  "mappings": [
+    {
+      "candidate_id": "CR-001",
+      "status": "assigned",
+      "requirement_id": "N04",
+      "reason": "候选主要目标是准确识别最终决策、未解决分歧和行动项（含负责人和时间），并以最后确认版本为准，完全符合N04定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N03"
+      ]
+    },
+    {
+      "candidate_id": "CR-002",
+      "status": "assigned",
+      "requirement_id": "N05",
+      "reason": "候选要求每条决策和争议可展开原始发言和前后文以核对是否为正式结论，符合N05定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N06"
+      ]
+    },
+    {
+      "candidate_id": "CR-003",
+      "status": "assigned",
+      "requirement_id": "N09",
+      "reason": "候选要求会议与日历自动关联，结束后自动出现在项目待处理列表并带入参会人和主题，符合N09定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N08"
+      ]
+    },
+    {
+      "candidate_id": "CR-004",
+      "status": "assigned",
+      "requirement_id": "N10",
+      "reason": "候选要求自定义客户交付模板（字段、顺序、必填项）并复制配置到其他会议，符合N10定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N03"
+      ]
+    },
+    {
+      "candidate_id": "CR-005",
+      "status": "assigned",
+      "requirement_id": "N09",
+      "reason": "候选主要目标是减少找文件、改名字和手工上传，属于自动接入会议内容，符合N09定义和纳入条件；保留人工确认环节不构成独立目标。",
+      "alternative_requirement_ids": [
+        "N11"
+      ]
+    }
+  ],
+  "excluded_candidate_ids": [],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "mapping-v2",
+    "elapsed_ms": 3279,
+    "attempt_count": 1
+  }
+}

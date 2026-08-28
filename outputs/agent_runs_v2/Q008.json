@@ -1,0 +1,108 @@
+{
+  "question": "哪些反馈提到了专业术语或者中英文混合识别问题？",
+  "plan": {
+    "route": "search",
+    "requirement_ids": [
+      "N02"
+    ],
+    "tool_calls": [
+      {
+        "tool_name": "search_evidence",
+        "operation": null,
+        "requirement_ids": [
+          "N02"
+        ],
+        "segments": [],
+        "value": null,
+        "query": "哪些反馈提到了专业术语或者中英文混合识别问题？",
+        "top_k": 12
+      }
+    ],
+    "reasoning_summary": "用户询问哪些反馈提到了专业术语或中英文混合识别问题，这属于查找原始证据，因此使用search_evidence，并提高top_k以获取更多支持者证据。"
+  },
+  "tool_results": [
+    {
+      "tool_name": "search_evidence",
+      "query": "哪些反馈提到了专业术语或者中英文混合识别问题？",
+      "requirement_ids": [
+        "N02"
+      ],
+      "segments": [],
+      "top_k": 12,
+      "items": [
+        {
+          "requirement_id": "N02",
+          "requirement_name": "专业术语与多语言识别",
+          "interview_id": "INT-010",
+          "participant_id": "UXR-01",
+          "segment": "用户研究员",
+          "candidate_id": "CR-002",
+          "quote": "我们访谈的是企业软件用户，模块名、内部简称和英文术语很多。有些词转错以后，看起来仍然像一句通顺的话，研究员不熟悉产品就发现不了。最好能使用项目术语表，并把低确定性的词突出显示。",
+          "start_char": 237,
+          "end_char": 325,
+          "retrieval_score": 16.0
+        },
+        {
+          "requirement_id": "N02",
+          "requirement_name": "专业术语与多语言识别",
+          "interview_id": "INT-009",
+          "participant_id": "CONSULT-03",
+          "segment": "咨询顾问",
+          "candidate_id": "CR-001",
+          "quote": "会议里可能中文、英文交替，还有不同地区团队自己的缩写。系统如果只按普通中文处理，会把产品名、法规简称和部门名称转得完全不一样。",
+          "start_char": 45,
+          "end_char": 108,
+          "retrieval_score": 9.0
+        },
+        {
+          "requirement_id": "N02",
+          "requirement_name": "专业术语与多语言识别",
+          "interview_id": "INT-012",
+          "participant_id": "UXR-03",
+          "segment": "用户研究员",
+          "candidate_id": "CR-002",
+          "quote": "访谈发生时要尽量识别正确的产品术语，进入知识库后又要知道新旧名称和同义词的关系。否则原文虽然保存了，实际还是搜不到。",
+          "start_char": 151,
+          "end_char": 209,
+          "retrieval_score": 9.0
+        },
+        {
+          "requirement_id": "N02",
+          "requirement_name": "专业术语与多语言识别",
+          "interview_id": "INT-007",
+          "participant_id": "CONSULT-01",
+          "segment": "咨询顾问",
+          "candidate_id": "CR-001",
+          "quote": "最好能让项目先维护一份术语表，包括客户部门名、系统名和常用缩写。遇到不确定的词可以标出来让我们确认，确认过以后同一项目里尽量保持一致。",
+          "start_char": 232,
+          "end_char": 299,
+          "retrieval_score": 4.0
+        }
+      ]
+    }
+  ],
+  "answer": "检索到4条独立受访者证据：\n- UXR-01（用户研究员，INT-010，N02「专业术语与多语言识别」）：“我们访谈的是企业软件用户，模块名、内部简称和英文术语很多。有些词转错以后，看起来仍然像一句通顺的话，研究员不熟悉产品就发现不了。最好能使用项目术语表，并把低确定性的词突出显示。”\n- CONSULT-03（咨询顾问，INT-009，N02「专业术语与多语言识别」）：“会议里可能中文、英文交替，还有不同地区团队自己的缩写。系统如果只按普通中文处理，会把产品名、法规简称和部门名称转得完全不一样。”\n- UXR-03（用户研究员，INT-012，N02「专业术语与多语言识别」）：“访谈发生时要尽量识别正确的产品术语，进入知识库后又要知道新旧名称和同义词的关系。否则原文虽然保存了，实际还是搜不到。”\n- CONSULT-01（咨询顾问，INT-007，N02「专业术语与多语言识别」）：“最好能让项目先维护一份术语表，包括客户部门名、系统名和常用缩写。遇到不确定的词可以标出来让我们确认，确认过以后同一项目里尽量保持一致。”",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 1831,
+    "attempt_count": 1
+  }
+}

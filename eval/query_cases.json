@@ -1,0 +1,241 @@
+{
+  "version": "1.0",
+  "project_id": "DEMO-MEETING-001",
+  "case_count": 24,
+  "route_definitions": {
+    "direct": "根据标准需求或统计口径定义直接回答，不调用工具",
+    "search": "调用证据检索工具",
+    "aggregate": "调用确定性统计工具",
+    "combined": "先统计，再检索相应证据",
+    "refuse": "当前材料不足或超出研究范围"
+  },
+  "cases": [
+    {
+      "case_id": "Q001",
+      "question": "行动项提取具体指什么？",
+      "expected_route": "direct",
+      "expected_tools": [],
+      "expected_requirement_ids": ["N04"],
+      "expected_statistics": []
+    },
+    {
+      "case_id": "Q002",
+      "question": "访问权限和数据保留与删除有什么区别？",
+      "expected_route": "direct",
+      "expected_tools": [],
+      "expected_requirement_ids": ["N11", "N12"],
+      "expected_statistics": []
+    },
+    {
+      "case_id": "Q003",
+      "question": "待归类是什么意思？",
+      "expected_route": "direct",
+      "expected_tools": [],
+      "expected_requirement_ids": [],
+      "expected_statistics": []
+    },
+    {
+      "case_id": "Q004",
+      "question": "独立用户数和需求提及数有什么区别？",
+      "expected_route": "direct",
+      "expected_tools": [],
+      "expected_requirement_ids": [],
+      "expected_statistics": []
+    },
+    {
+      "case_id": "Q005",
+      "question": "有没有人希望会议结束后自动从日历和会议平台获取内容？",
+      "expected_route": "search",
+      "expected_tools": ["search_evidence"],
+      "expected_requirement_ids": ["N09"],
+      "expected_statistics": []
+    },
+    {
+      "case_id": "Q006",
+      "question": "谁担心客户会议的原始内容被无关人员看到？",
+      "expected_route": "search",
+      "expected_tools": ["search_evidence"],
+      "expected_requirement_ids": ["N11"],
+      "expected_statistics": []
+    },
+    {
+      "case_id": "Q007",
+      "question": "访谈中有没有跨多场会议搜索历史问题的需求？",
+      "expected_route": "search",
+      "expected_tools": ["search_evidence"],
+      "expected_requirement_ids": ["N06"],
+      "expected_statistics": []
+    },
+    {
+      "case_id": "Q008",
+      "question": "哪些反馈提到了专业术语或者中英文混合识别问题？",
+      "expected_route": "search",
+      "expected_tools": ["search_evidence"],
+      "expected_requirement_ids": ["N02"],
+      "expected_statistics": []
+    },
+    {
+      "case_id": "Q009",
+      "question": "有没有用户希望自己配置纪要字段和模板？",
+      "expected_route": "search",
+      "expected_tools": ["search_evidence"],
+      "expected_requirement_ids": ["N10"],
+      "expected_statistics": []
+    },
+    {
+      "case_id": "Q010",
+      "question": "哪些用户提到行动项记录下来以后还是没人跟进？",
+      "expected_route": "search",
+      "expected_tools": ["search_evidence"],
+      "expected_requirement_ids": ["N07"],
+      "expected_statistics": []
+    },
+    {
+      "case_id": "Q011",
+      "question": "有多少名独立用户提到了行动项提取？",
+      "expected_route": "aggregate",
+      "expected_tools": ["aggregate_requirements"],
+      "expected_requirement_ids": ["N04"],
+      "expected_statistics": [
+        {"metric": "distinct_participants", "requirement_id": "N04", "value": 4, "denominator": 12}
+      ]
+    },
+    {
+      "case_id": "Q012",
+      "question": "说话人准确识别覆盖了多少受访者？",
+      "expected_route": "aggregate",
+      "expected_tools": ["aggregate_requirements"],
+      "expected_requirement_ids": ["N01"],
+      "expected_statistics": [
+        {"metric": "distinct_participants", "requirement_id": "N01", "value": 3, "denominator": 12}
+      ]
+    },
+    {
+      "case_id": "Q013",
+      "question": "有多少用户关注录音授权、数据保留或删除？",
+      "expected_route": "aggregate",
+      "expected_tools": ["aggregate_requirements"],
+      "expected_requirement_ids": ["N12"],
+      "expected_statistics": [
+        {"metric": "distinct_participants", "requirement_id": "N12", "value": 4, "denominator": 12}
+      ]
+    },
+    {
+      "case_id": "Q014",
+      "question": "产品经理群体中提及人数最多的需求是什么？",
+      "expected_route": "aggregate",
+      "expected_tools": ["aggregate_requirements"],
+      "expected_requirement_ids": ["N04", "N08"],
+      "expected_statistics": [
+        {"metric": "segment_top_distinct_participants", "segment": "产品经理", "requirement_ids": ["N04", "N08"], "value": 2, "denominator": 3}
+      ]
+    },
+    {
+      "case_id": "Q015",
+      "question": "销售群体中提及人数最多的需求是什么？",
+      "expected_route": "aggregate",
+      "expected_tools": ["aggregate_requirements"],
+      "expected_requirement_ids": ["N07", "N08"],
+      "expected_statistics": [
+        {"metric": "segment_top_distinct_participants", "segment": "销售", "requirement_ids": ["N07", "N08"], "value": 2, "denominator": 3}
+      ]
+    },
+    {
+      "case_id": "Q016",
+      "question": "咨询顾问群体中提及人数最多的需求是什么？",
+      "expected_route": "aggregate",
+      "expected_tools": ["aggregate_requirements"],
+      "expected_requirement_ids": ["N02", "N05"],
+      "expected_statistics": [
+        {"metric": "segment_top_distinct_participants", "segment": "咨询顾问", "requirement_ids": ["N02", "N05"], "value": 2, "denominator": 3}
+      ]
+    },
+    {
+      "case_id": "Q017",
+      "question": "用户研究员群体中提及人数最多的需求是什么？",
+      "expected_route": "aggregate",
+      "expected_tools": ["aggregate_requirements"],
+      "expected_requirement_ids": ["N02", "N06", "N12"],
+      "expected_statistics": [
+        {"metric": "segment_top_distinct_participants", "segment": "用户研究员", "requirement_ids": ["N02", "N06", "N12"], "value": 2, "denominator": 3}
+      ]
+    },
+    {
+      "case_id": "Q018",
+      "question": "哪些需求都被4名独立用户提到？",
+      "expected_route": "aggregate",
+      "expected_tools": ["aggregate_requirements"],
+      "expected_requirement_ids": ["N02", "N04", "N05", "N06", "N08", "N12"],
+      "expected_statistics": [
+        {"metric": "distinct_participants_equal", "value": 4, "denominator": 12}
+      ]
+    },
+    {
+      "case_id": "Q019",
+      "question": "产品经理最常提到哪些需求？请同时给出原始证据。",
+      "expected_route": "combined",
+      "expected_tools": ["aggregate_requirements", "search_evidence"],
+      "expected_requirement_ids": ["N04", "N08"],
+      "expected_statistics": [
+        {"metric": "segment_top_distinct_participants", "segment": "产品经理", "requirement_ids": ["N04", "N08"], "value": 2, "denominator": 3}
+      ]
+    },
+    {
+      "case_id": "Q020",
+      "question": "销售和用户研究员最常见的需求分别是什么？给出支持这些结论的访谈证据。",
+      "expected_route": "combined",
+      "expected_tools": ["aggregate_requirements", "search_evidence"],
+      "expected_requirement_ids": ["N07", "N08", "N02", "N06", "N12"],
+      "expected_statistics": [
+        {"metric": "segment_top_distinct_participants", "segment": "销售", "requirement_ids": ["N07", "N08"], "value": 2, "denominator": 3},
+        {"metric": "segment_top_distinct_participants", "segment": "用户研究员", "requirement_ids": ["N02", "N06", "N12"], "value": 2, "denominator": 3}
+      ]
+    },
+    {
+      "case_id": "Q021",
+      "question": "哪些用户群体关注数据保留与删除？每组有多少人，并给出证据。",
+      "expected_route": "combined",
+      "expected_tools": ["aggregate_requirements", "search_evidence"],
+      "expected_requirement_ids": ["N12"],
+      "expected_statistics": [
+        {"metric": "segment_distinct_participants", "requirement_id": "N12", "segment": "销售", "value": 1, "denominator": 3},
+        {"metric": "segment_distinct_participants", "requirement_id": "N12", "segment": "咨询顾问", "value": 1, "denominator": 3},
+        {"metric": "segment_distinct_participants", "requirement_id": "N12", "segment": "用户研究员", "value": 2, "denominator": 3}
+      ]
+    },
+    {
+      "case_id": "Q022",
+      "question": "有多少用户要求结论能够追溯原文？他们具体怎么说？",
+      "expected_route": "combined",
+      "expected_tools": ["aggregate_requirements", "search_evidence"],
+      "expected_requirement_ids": ["N05"],
+      "expected_participant_ids": ["PM-01", "CONSULT-01", "CONSULT-02", "UXR-01"],
+      "expected_statistics": [
+        {"metric": "distinct_participants", "requirement_id": "N05", "value": 4, "denominator": 12}
+      ]
+    },
+    {
+      "case_id": "Q023",
+      "question": "哪些用户希望把会议结果同步到外部业务系统？给出人数和证据。",
+      "expected_route": "combined",
+      "expected_tools": ["aggregate_requirements", "search_evidence"],
+      "expected_requirement_ids": ["N08"],
+      "expected_participant_ids": ["PM-01", "PM-03", "SALES-02", "SALES-03"],
+      "expected_statistics": [
+        {"metric": "distinct_participants", "requirement_id": "N08", "value": 4, "denominator": 12}
+      ]
+    },
+    {
+      "case_id": "Q024",
+      "question": "能否得出所有受访者都关注行动项提取的结论？请用数据和证据说明。",
+      "expected_route": "combined",
+      "expected_tools": ["aggregate_requirements", "search_evidence"],
+      "expected_requirement_ids": ["N04"],
+      "expected_statistics": [
+        {"metric": "distinct_participants", "requirement_id": "N04", "value": 4, "denominator": 12},
+        {"metric": "coverage_rate", "requirement_id": "N04", "value": 0.3333333333, "denominator": 12}
+      ],
+      "expected_conclusion": "不支持。仅4名独立受访者提及，占12名受访者的33.3%。"
+    }
+  ]
+}

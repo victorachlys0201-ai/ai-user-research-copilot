@@ -1,0 +1,36 @@
+{
+  "question": "行动项提取具体指什么？",
+  "plan": {
+    "route": "direct",
+    "requirement_ids": [
+      "N04"
+    ],
+    "tool_calls": [],
+    "reasoning_summary": "用户询问行动项提取的定义，属于标准需求定义解释，直接回答。"
+  },
+  "tool_results": [],
+  "answer": "N04「决策、行动项及负责人提取」：从会议中识别已经形成的结论、后续任务、负责人和时间要求。",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 4113,
+    "attempt_count": 1
+  }
+}

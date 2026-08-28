@@ -1,0 +1,319 @@
+{
+  "evaluation_method": "exact_gold_evidence_mapping_v1",
+  "metrics": {
+    "mapping_accuracy": 1.0,
+    "correct_candidate_mappings": 41,
+    "evaluable_candidates": 41,
+    "exact_gold_link_recall": 1.0,
+    "correct_gold_links": 41,
+    "exact_gold_links": 41,
+    "assigned_total": 55,
+    "unmatched_total": 6,
+    "unlabeled_assigned_count": 14,
+    "unlabeled_unmatched_count": 6
+  },
+  "failures": [],
+  "unlabeled_decisions": [
+    {
+      "interview_id": "INT-001",
+      "candidate_id": "CR-005",
+      "description": "纪要的准确性和可检查性比自动同步更重要，需要能快速验证理解是否正确",
+      "actual_status": "unmatched",
+      "actual_requirement_id": null,
+      "reason": "候选强调准确性和可检查性，但未明确要求返回原话、来源或上下文，也未涉及跨会议查找等具体任务，不符合N05或N06的纳入条件。",
+      "alternative_requirement_ids": [
+        "N05",
+        "N06"
+      ]
+    },
+    {
+      "interview_id": "INT-002",
+      "candidate_id": "CR-002",
+      "description": "当说话人识别不确定时，系统应标记不确定性并允许用户手动确认，而不是自信地给出错误归属",
+      "actual_status": "assigned",
+      "actual_requirement_id": "N01",
+      "reason": "候选要求当说话人识别不确定时标记不确定性并允许手动确认，是N01（说话人识别）的边界条件和异常处理，没有独立于N01的用户目标。",
+      "alternative_requirement_ids": []
+    },
+    {
+      "interview_id": "INT-002",
+      "candidate_id": "CR-004",
+      "description": "配置好的模板和规则应可重复使用，避免每次会议都重新设置或编写提示词",
+      "actual_status": "assigned",
+      "actual_requirement_id": "N10",
+      "reason": "候选强调配置好的模板和规则可重复使用，是N10（自定义模板、字段和工作流）的细化，没有独立于N10的目标。",
+      "alternative_requirement_ids": []
+    },
+    {
+      "interview_id": "INT-002",
+      "candidate_id": "CR-005",
+      "description": "在用户手动确认某段发言的说话人后，系统应能自动修正同一场会议中后续相似声音的归属",
+      "actual_status": "assigned",
+      "actual_requirement_id": "N01",
+      "reason": "候选要求手动确认后自动修正后续相似声音的归属，是N01（说话人识别）的边界条件和异常处理，且没有第二个独立目标。",
+      "alternative_requirement_ids": []
+    },
+    {
+      "interview_id": "INT-003",
+      "candidate_id": "CR-002",
+      "description": "对已识别的行动项进行状态跟踪，并在临近截止日期时提醒负责人",
+      "actual_status": "assigned",
+      "actual_requirement_id": "N07",
+      "reason": "候选明确要求对已识别的行动项进行状态跟踪和截止日期提醒，属于N07“会后待办提醒与进度跟踪”的核心任务，与N04的提取任务不同。",
+      "alternative_requirement_ids": [
+        "N04"
+      ]
+    },
+    {
+      "interview_id": "INT-004",
+      "candidate_id": "CR-002",
+      "description": "内部销售复盘纪要需要突出机会风险和支持需求，而不是按时间顺序总结",
+      "actual_status": "assigned",
+      "actual_requirement_id": "N03",
+      "reason": "候选要求内部销售复盘纪要突出机会风险和支持需求，属于按会议场景生成结构化纪要，符合N03定义中根据会议类型提取对应信息要素并以适合场景的结构呈现纪要。",
+      "alternative_requirement_ids": [
+        "N04"
+      ]
+    },
+    {
+      "interview_id": "INT-004",
+      "candidate_id": "CR-005",
+      "description": "提醒功能需要支持根据明确时间提醒，无时间的行动项可补充日期，并显示完成状态",
+      "actual_status": "assigned",
+      "actual_requirement_id": "N07",
+      "reason": "候选要求根据明确时间提醒、补充日期并显示完成状态，属于会后待办提醒与进度跟踪，符合N07定义和纳入条件（查看行动项是否完成）。",
+      "alternative_requirement_ids": [
+        "N04"
+      ]
+    },
+    {
+      "interview_id": "INT-004",
+      "candidate_id": "CR-007",
+      "description": "自动进入待处理列表需要用户确认，且允许跳过非正式会议",
+      "actual_status": "assigned",
+      "actual_requirement_id": "N09",
+      "reason": "候选要求自动进入待处理列表需用户确认，且允许跳过非正式会议，属于N09的边界条件或异常处理，主要目标仍是自动接入会议和日历，符合N09定义。",
+      "alternative_requirement_ids": [
+        "N08"
+      ]
+    },
+    {
+      "interview_id": "INT-005",
+      "candidate_id": "CR-004",
+      "description": "会议工具不需要成为新的客户管理系统，只需将会议确认的信息准确传递到原有系统即可。",
+      "actual_status": "assigned",
+      "actual_requirement_id": "N08",
+      "reason": "候选强调将会议确认的信息准确传递到原有系统，而非成为新系统，符合N08的同步至业务系统目标。",
+      "alternative_requirement_ids": [
+        "N07"
+      ]
+    },
+    {
+      "interview_id": "INT-005",
+      "candidate_id": "CR-005",
+      "description": "自动生成的会议标题需要更清晰易辨，避免过长或相似导致难以查找。",
+      "actual_status": "unmatched",
+      "actual_requirement_id": null,
+      "reason": "候选要求会议标题清晰易辨，属于界面展示偏好，不在现有标准需求范围内，且无具体用户任务对应。",
+      "alternative_requirement_ids": []
+    },
+    {
+      "interview_id": "INT-006",
+      "candidate_id": "CR-004",
+      "description": "分享会议内容时，能够明确区分并控制分享的是结论、片段还是全部原文，且原始录音和完整逐字稿不一定随结论一起开放",
+      "actual_status": "assigned",
+      "actual_requirement_id": "N11",
+      "reason": "候选要求分享时区分结论、片段或全部原文，并控制原始录音和完整逐字稿的开放，符合N11'细粒度访问权限与安全分享'的定义和纳入条件（只分享结论而不暴露原始录音、按角色配置查看和分享权限）。",
+      "alternative_requirement_ids": [
+        "N05"
+      ]
+    },
+    {
+      "interview_id": "INT-006",
+      "candidate_id": "CR-006",
+      "description": "系统需要明确告知当前数据的保存和删除规则，根据客户同意用途决定是否保留摘要，不能默认永久保存",
+      "actual_status": "assigned",
+      "actual_requirement_id": "N12",
+      "reason": "候选要求明确告知当前数据的保存和删除规则，根据客户同意用途决定是否保留摘要，符合N12'录音授权、数据保留与删除'的定义和纳入条件（限制数据用途和保存范围、按期限自动删除原始内容）。",
+      "alternative_requirement_ids": [
+        "N11"
+      ]
+    },
+    {
+      "interview_id": "INT-007",
+      "candidate_id": "CR-005",
+      "description": "AI辅助召回和整理跨访谈内容，但最终判断由顾问完成",
+      "actual_status": "unmatched",
+      "actual_requirement_id": null,
+      "reason": "候选主要目标是AI辅助召回和整理跨访谈内容，但最终判断由顾问完成，属于通用AI辅助和人工确认，没有对应标准需求中的具体用户任务，且涉及跨会议整理但未明确检索、比较或追踪，不符合N06。",
+      "alternative_requirement_ids": [
+        "N06"
+      ]
+    },
+    {
+      "interview_id": "INT-008",
+      "candidate_id": "CR-005",
+      "description": "减少找文件、改名字和手工上传等操作，但保留项目负责人对会议是否可处理的确认环节",
+      "actual_status": "assigned",
+      "actual_requirement_id": "N09",
+      "reason": "候选主要目标是减少找文件、改名字和手工上传，属于自动接入会议内容，符合N09定义和纳入条件；保留人工确认环节不构成独立目标。",
+      "alternative_requirement_ids": [
+        "N11"
+      ]
+    },
+    {
+      "interview_id": "INT-009",
+      "candidate_id": "CR-003",
+      "description": "系统应把外部材料中的命令性文本当作普通内容处理，不执行其中的指令",
+      "actual_status": "unmatched",
+      "actual_requirement_id": null,
+      "reason": "候选要求系统将外部材料中的命令性文本当作普通内容处理，不执行指令。这属于通用安全原则或数据处理规则，没有对应标准需求中的具体用户任务。标准需求均未定义此类安全处理任务，因此无法归入任何标准需求。",
+      "alternative_requirement_ids": []
+    },
+    {
+      "interview_id": "INT-009",
+      "candidate_id": "CR-005",
+      "description": "权限控制和数据删除需要作为独立机制分别管理",
+      "actual_status": "unmatched",
+      "actual_requirement_id": null,
+      "reason": "候选强调权限控制和数据删除是独立机制，不能合并。这本身不是用户任务，而是对两个标准需求边界的澄清。候选没有提出新的具体用户目标，且标准需求N11和N12分别覆盖权限和删除，但候选并未要求实现其中任何一个，而是要求两者独立管理。根据规则，若候选同时涉及两个独立标准目标，不得强制归并，应设为unmatched。",
+      "alternative_requirement_ids": [
+        "N11",
+        "N12"
+      ]
+    },
+    {
+      "interview_id": "INT-010",
+      "candidate_id": "CR-005",
+      "description": "AI辅助归纳时需展示归并理由，最终主题命名和解释由研究员确认",
+      "actual_status": "unmatched",
+      "actual_requirement_id": null,
+      "reason": "候选要求展示归并理由和人工确认，但未涉及跨会议查找、比较或变化追踪，不符合N06；也未定义具体用户任务，属于通用AI可解释性要求，因此不归入任何标准需求。",
+      "alternative_requirement_ids": [
+        "N06"
+      ]
+    },
+    {
+      "interview_id": "INT-011",
+      "candidate_id": "CR-003",
+      "description": "用户需要系统在授权到期时提醒研究负责人确认处理，而不是自动执行删除操作。",
+      "actual_status": "assigned",
+      "actual_requirement_id": "N12",
+      "reason": "候选描述为授权到期时提醒研究负责人确认处理，属于N12数据保留与删除中的管理保存期限和删除规则的细化，且没有独立于N12的第二个目标。",
+      "alternative_requirement_ids": []
+    },
+    {
+      "interview_id": "INT-011",
+      "candidate_id": "CR-004",
+      "description": "用户需要系统在判断研究类型时提供建议，但最终由用户选择启用哪些字段，而不是自动决定。",
+      "actual_status": "assigned",
+      "actual_requirement_id": "N10",
+      "reason": "候选描述为系统提供研究类型建议但由用户选择启用字段，强调自定义和可复用，符合N10自定义模板、字段和工作流的定义，属于N10的边界条件或细化。",
+      "alternative_requirement_ids": [
+        "N03"
+      ]
+    },
+    {
+      "interview_id": "INT-012",
+      "candidate_id": "CR-005",
+      "description": "用户需要系统在跨项目检索时自动遵守访问范围和保留规则，确保权限不被绕过。",
+      "actual_status": "assigned",
+      "actual_requirement_id": "N11",
+      "reason": "候选要求跨项目检索时自动遵守访问范围和保留规则，确保权限不被绕过，属于访问权限控制范畴，符合N11的定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N12"
+      ]
+    }
+  ],
+  "per_interview": [
+    {
+      "interview_id": "INT-001",
+      "evaluable_candidates": 4,
+      "correct_candidate_mappings": 4,
+      "exact_gold_links": 4,
+      "correct_gold_links": 4
+    },
+    {
+      "interview_id": "INT-002",
+      "evaluable_candidates": 2,
+      "correct_candidate_mappings": 2,
+      "exact_gold_links": 2,
+      "correct_gold_links": 2
+    },
+    {
+      "interview_id": "INT-003",
+      "evaluable_candidates": 3,
+      "correct_candidate_mappings": 3,
+      "exact_gold_links": 3,
+      "correct_gold_links": 3
+    },
+    {
+      "interview_id": "INT-004",
+      "evaluable_candidates": 4,
+      "correct_candidate_mappings": 4,
+      "exact_gold_links": 4,
+      "correct_gold_links": 4
+    },
+    {
+      "interview_id": "INT-005",
+      "evaluable_candidates": 3,
+      "correct_candidate_mappings": 3,
+      "exact_gold_links": 3,
+      "correct_gold_links": 3
+    },
+    {
+      "interview_id": "INT-006",
+      "evaluable_candidates": 4,
+      "correct_candidate_mappings": 4,
+      "exact_gold_links": 4,
+      "correct_gold_links": 4
+    },
+    {
+      "interview_id": "INT-007",
+      "evaluable_candidates": 4,
+      "correct_candidate_mappings": 4,
+      "exact_gold_links": 4,
+      "correct_gold_links": 4
+    },
+    {
+      "interview_id": "INT-008",
+      "evaluable_candidates": 4,
+      "correct_candidate_mappings": 4,
+      "exact_gold_links": 4,
+      "correct_gold_links": 4
+    },
+    {
+      "interview_id": "INT-009",
+      "evaluable_candidates": 3,
+      "correct_candidate_mappings": 3,
+      "exact_gold_links": 3,
+      "correct_gold_links": 3
+    },
+    {
+      "interview_id": "INT-010",
+      "evaluable_candidates": 4,
+      "correct_candidate_mappings": 4,
+      "exact_gold_links": 4,
+      "correct_gold_links": 4
+    },
+    {
+      "interview_id": "INT-011",
+      "evaluable_candidates": 2,
+      "correct_candidate_mappings": 2,
+      "exact_gold_links": 2,
+      "correct_gold_links": 2
+    },
+    {
+      "interview_id": "INT-012",
+      "evaluable_candidates": 4,
+      "correct_candidate_mappings": 4,
+      "exact_gold_links": 4,
+      "correct_gold_links": 4
+    }
+  ],
+  "caveats": [
+    "仅对能够通过预置原文证据唯一关联到标准需求的候选计算归并准确率。",
+    "没有精确真值证据的额外候选不自动判对或判错，只报告assigned/unmatched数量。",
+    "所有指标仅代表合成测试集，不外推至真实业务数据。"
+  ]
+}

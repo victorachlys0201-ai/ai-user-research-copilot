@@ -1,0 +1,116 @@
+{
+  "interview_id": "INT-005",
+  "participant_id": "SALES-02",
+  "segment": "销售",
+  "candidate_requirements": [
+    {
+      "candidate_id": "CR-001",
+      "description": "在销售复盘纪要中，需要准确区分发言人的角色（如原电话中的客户、当事销售、主管点评），避免因说话人识别错误导致责任归属误解。",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表达了对发言人角色区分准确性的需求，并指出错误标注的不可接受性，支持该需求。",
+      "evidence": [
+        {
+          "quote": "我们需要知道这句话来自原电话、当事销售还是主管点评，不能都混在一起。",
+          "start_char": 188,
+          "end_char": 222,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        },
+        {
+          "quote": "其实我能接受它标注“发言人A”让我确认，不能接受的是它看起来很确定，实际把人分错了。",
+          "start_char": 274,
+          "end_char": 316,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-002",
+      "description": "复盘后产生的改进动作需要与复盘关联，并能跟踪每名成员的完成情况，在未按时完成时进行提醒。",
+      "expression_type": "explicit",
+      "explanation": "受访者明确提出了对改进项跟踪和提醒的需求，并强调与复盘关联的重要性，支持该需求。",
+      "evidence": [
+        {
+          "quote": "我希望能看到每名成员的改进项是否完成，到了时间还没更新就提醒一下。",
+          "start_char": 404,
+          "end_char": 437,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        },
+        {
+          "quote": "它最好和那次复盘关联。只看到“跟进客户”我可能不知道为什么要做，如果能回到当时的复盘主题就清楚。",
+          "start_char": 464,
+          "end_char": 512,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-003",
+      "description": "复盘确认后的改进项需要自动分发到相应系统（客户信息进客户档案，团队动作进任务列表），减少手工重复录入。",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表达了希望改进项自动分发到现有系统的需求，以减少重复录入和遗漏，支持该需求。",
+      "evidence": [
+        {
+          "quote": "复盘确认后的改进项如果还要手工复制两遍，很容易漏。我希望客户相关信息进客户档案，团队动作进任务列表，至少减少重复录入。",
+          "start_char": 587,
+          "end_char": 646,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-004",
+      "description": "会议工具不需要成为新的客户管理系统，只需将会议确认的信息准确传递到原有系统即可。",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表达了会议工具的角色定位，即作为信息传递者而非替代系统，支持该需求。",
+      "evidence": [
+        {
+          "quote": "不是，它没必要变成新的客户管理系统。会议里确认了什么，它负责把信息准确送过去就好，后续还是在我们原来的系统里做。",
+          "start_char": 673,
+          "end_char": 729,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-005",
+      "description": "自动生成的会议标题需要更清晰易辨，避免过长或相似导致难以查找。",
+      "expression_type": "explicit",
+      "explanation": "受访者明确提出了对会议标题可辨识性的需求，虽然优先级较低，但属于明确表达的需求。",
+      "evidence": [
+        {
+          "quote": "自动生成的会议标题有时候很长，而且几场复盘标题差不多，不方便找。",
+          "start_char": 757,
+          "end_char": 789,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    }
+  ],
+  "blocked_requirement_count": 0,
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "extraction-v2",
+    "elapsed_ms": 5038,
+    "attempt_count": 1
+  }
+}

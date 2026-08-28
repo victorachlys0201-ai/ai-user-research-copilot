@@ -1,0 +1,61 @@
+{
+  "interview_id": "INT-007",
+  "participant_id": "CONSULT-01",
+  "segment": "咨询顾问",
+  "source_prompt_version": "extraction-v2",
+  "mappings": [
+    {
+      "candidate_id": "CR-001",
+      "status": "assigned",
+      "requirement_id": "N02",
+      "reason": "候选要求维护术语表并确保术语一致性，属于专业术语与多语言识别范畴，符合N02定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N01"
+      ]
+    },
+    {
+      "candidate_id": "CR-002",
+      "status": "assigned",
+      "requirement_id": "N03",
+      "reason": "候选要求按访谈类型生成适配的纪要结构，符合N03按会议场景生成结构化纪要的定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N10"
+      ]
+    },
+    {
+      "candidate_id": "CR-003",
+      "status": "assigned",
+      "requirement_id": "N05",
+      "reason": "候选要求关键判断能追溯到客户原话，符合N05结论与原文可追溯的定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N06"
+      ]
+    },
+    {
+      "candidate_id": "CR-004",
+      "status": "assigned",
+      "requirement_id": "N06",
+      "reason": "候选要求跨访谈比较不同部门观点并呈现共同点和冲突，符合N06跨会议内容检索与关联的定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N05"
+      ]
+    },
+    {
+      "candidate_id": "CR-005",
+      "status": "unmatched",
+      "requirement_id": null,
+      "reason": "候选主要目标是AI辅助召回和整理跨访谈内容，但最终判断由顾问完成，属于通用AI辅助和人工确认，没有对应标准需求中的具体用户任务，且涉及跨会议整理但未明确检索、比较或追踪，不符合N06。",
+      "alternative_requirement_ids": [
+        "N06"
+      ]
+    }
+  ],
+  "excluded_candidate_ids": [],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "mapping-v2",
+    "elapsed_ms": 3086,
+    "attempt_count": 1
+  }
+}

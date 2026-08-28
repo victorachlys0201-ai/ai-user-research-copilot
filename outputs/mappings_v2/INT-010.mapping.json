@@ -1,0 +1,61 @@
+{
+  "interview_id": "INT-010",
+  "participant_id": "UXR-01",
+  "segment": "用户研究员",
+  "source_prompt_version": "extraction-v2",
+  "mappings": [
+    {
+      "candidate_id": "CR-001",
+      "status": "assigned",
+      "requirement_id": "N01",
+      "reason": "候选明确要求区分说话人，避免将访谈员的问题归到受访者名下，符合N01的定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N02"
+      ]
+    },
+    {
+      "candidate_id": "CR-002",
+      "status": "assigned",
+      "requirement_id": "N02",
+      "reason": "候选要求准确转写专业术语和低确定性词，符合N02的定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N01"
+      ]
+    },
+    {
+      "candidate_id": "CR-003",
+      "status": "assigned",
+      "requirement_id": "N05",
+      "reason": "候选要求AI洞察链接到原话和上下文，以便追溯来源，符合N05的定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N06"
+      ]
+    },
+    {
+      "candidate_id": "CR-004",
+      "status": "assigned",
+      "requirement_id": "N06",
+      "reason": "候选要求跨访谈检索并召回相关原文，保留差异和反例，符合N06的定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N05"
+      ]
+    },
+    {
+      "candidate_id": "CR-005",
+      "status": "unmatched",
+      "requirement_id": null,
+      "reason": "候选要求展示归并理由和人工确认，但未涉及跨会议查找、比较或变化追踪，不符合N06；也未定义具体用户任务，属于通用AI可解释性要求，因此不归入任何标准需求。",
+      "alternative_requirement_ids": [
+        "N06"
+      ]
+    }
+  ],
+  "excluded_candidate_ids": [],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "mapping-v2",
+    "elapsed_ms": 3278,
+    "attempt_count": 1
+  }
+}

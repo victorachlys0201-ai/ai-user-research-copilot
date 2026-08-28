@@ -1,0 +1,100 @@
+{
+  "interview_id": "INT-001",
+  "participant_id": "PM-01",
+  "segment": "产品经理",
+  "candidate_requirements": [
+    {
+      "candidate_id": "CR-001",
+      "description": "会议纪要需要区分结论、争议点和待确认项，不能只是简单压缩对话",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表示不同会议需要结构化输出，区分结论、争议和待验证项，否则仍需自己重新组织。",
+      "evidence": [
+        {
+          "quote": "产品评审至少要分清楚最后确认的结论、还没解决的争议，以及后面需要继续验证的问题。它如果只是把大家说过的话压缩一遍，我还是得自己重新组织。",
+          "start_char": 264,
+          "end_char": 332,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-002",
+      "description": "自动提取行动项时，需要准确识别任务、负责人和时间，避免将讨论中的假设误判为确定任务",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表达希望自动提取任务、负责人和时间，并强调不能误判假设为确定任务。",
+      "evidence": [
+        {
+          "quote": "最麻烦的是负责人和时间经常散落在对话里，比如有人说“那这个我回去问一下”，但纪要只记了“需要确认”。到下周大家才发现根本没人知道是谁负责，也没有截止时间。我希望它能把任务、负责人和时间单独列出来，但别把讨论中的假设误判成已经确定的任务。",
+          "start_char": 351,
+          "end_char": 469,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-003",
+      "description": "对于自动生成的结论，需要能追溯到原话和上下文，以便核对和解释",
+      "expression_type": "explicit",
+      "explanation": "受访者明确要求点击结论可查看原话和上下文，以支持核对和向研发解释。",
+      "evidence": [
+        {
+          "quote": "我希望点一下那条结论，就能回到当时的原话，最好还能看到前后几句。这样我跟研发解释“为什么要做”时，不用再把整段录音拖来拖去。",
+          "start_char": 533,
+          "end_char": 595,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-004",
+      "description": "确认后的行动项应能直接同步到项目管理工具，避免重复录入和不同步问题",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表达希望确认后的行动项能直接进入现有任务列表，减少重复录入和同步问题。",
+      "evidence": [
+        {
+          "quote": "纪要整理完以后，我还要把行动项重新录入项目管理工具，补负责人、截止时间和关联需求。重复录入很浪费时间，而且经常出现纪要改了、任务系统里却没同步的情况。如果确认后的行动项能直接进入现有任务列表，会顺很多。",
+          "start_char": 621,
+          "end_char": 722,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-005",
+      "description": "纪要的准确性和可检查性比自动同步更重要，需要能快速验证理解是否正确",
+      "expression_type": "mixed",
+      "explanation": "受访者明确表示优先解决结论和行动项的准确性，同时隐含需求是纪要需要支持快速检查，确保理解无误。",
+      "evidence": [
+        {
+          "quote": "我会先选把结论和行动项整理准确。因为只要这一步不可靠，后面同步得再自动也没有意义。但准确不是说给我一个看起来很完整的答案，而是我能快速检查它有没有理解错。",
+          "start_char": 839,
+          "end_char": 916,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    }
+  ],
+  "blocked_requirement_count": 0,
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "extraction-v2",
+    "elapsed_ms": 6674,
+    "attempt_count": 1
+  }
+}

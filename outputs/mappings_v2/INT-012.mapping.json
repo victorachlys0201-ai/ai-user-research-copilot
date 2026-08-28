@@ -1,0 +1,61 @@
+{
+  "interview_id": "INT-012",
+  "participant_id": "UXR-03",
+  "segment": "用户研究员",
+  "source_prompt_version": "extraction-v2",
+  "mappings": [
+    {
+      "candidate_id": "CR-001",
+      "status": "assigned",
+      "requirement_id": "N06",
+      "reason": "候选明确要求跨项目和访谈检索历史资料，并返回相关片段，同时关注结论的变化，符合N06跨会议内容检索与关联的定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N05"
+      ]
+    },
+    {
+      "candidate_id": "CR-002",
+      "status": "assigned",
+      "requirement_id": "N02",
+      "reason": "候选要求识别产品术语的新旧名称和同义词，以便历史资料可被搜索，属于专业术语与多语言识别的范畴，符合N02的定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N06"
+      ]
+    },
+    {
+      "candidate_id": "CR-003",
+      "status": "assigned",
+      "requirement_id": "N11",
+      "reason": "候选要求为不同级别的材料设置不同访问权限并控制分享范围，符合N11细粒度访问权限与安全分享的定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N12"
+      ]
+    },
+    {
+      "candidate_id": "CR-004",
+      "status": "assigned",
+      "requirement_id": "N12",
+      "reason": "候选要求根据同意范围和研究周期管理保存期限并自动执行保留或删除，符合N12录音授权、数据保留与删除的定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N11"
+      ]
+    },
+    {
+      "candidate_id": "CR-005",
+      "status": "assigned",
+      "requirement_id": "N11",
+      "reason": "候选要求跨项目检索时自动遵守访问范围和保留规则，确保权限不被绕过，属于访问权限控制范畴，符合N11的定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N12"
+      ]
+    }
+  ],
+  "excluded_candidate_ids": [],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "mapping-v2",
+    "elapsed_ms": 3277,
+    "attempt_count": 1
+  }
+}

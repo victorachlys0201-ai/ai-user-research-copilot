@@ -1,0 +1,69 @@
+{
+  "question": "有多少名独立用户提到了行动项提取？",
+  "plan": {
+    "route": "aggregate",
+    "requirement_ids": [
+      "N04"
+    ],
+    "tool_calls": [
+      {
+        "tool_name": "aggregate_requirements",
+        "operation": "requirement_counts",
+        "requirement_ids": [
+          "N04"
+        ],
+        "segments": [],
+        "value": null,
+        "query": null,
+        "top_k": 3
+      }
+    ],
+    "reasoning_summary": "用户询问提到行动项提取的独立用户数，属于统计需求，需调用aggregate_requirements进行计数。"
+  },
+  "tool_results": [
+    {
+      "tool_name": "aggregate_requirements",
+      "operation": "requirement_counts",
+      "items": [
+        {
+          "requirement_id": "N04",
+          "requirement_name": "决策、行动项及负责人提取",
+          "distinct_participants": 4,
+          "mention_count": 4,
+          "coverage_numerator": 4,
+          "coverage_denominator": 12,
+          "coverage_rate": 0.3333
+        }
+      ],
+      "calculation_scope": {
+        "interviews": 12,
+        "participants": 12,
+        "review_policy": "为验证后端闭环，暂将证据有效的待审核候选视为demo已确认；正式产品必须由用户确认、修改或驳回。"
+      }
+    }
+  ],
+  "answer": "N04「决策、行动项及负责人提取」：4/12名，覆盖率33.3%，共4次有效提及。",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 1334,
+    "attempt_count": 1
+  }
+}

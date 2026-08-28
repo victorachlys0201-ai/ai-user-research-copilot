@@ -1,0 +1,83 @@
+{
+  "interview_id": "DEMO-001",
+  "participant_id": "DEMO-PM-01",
+  "segment": "产品经理",
+  "candidate_requirements": [
+    {
+      "candidate_id": "CR-001",
+      "description": "会议行动项需要明确提取任务、负责人和截止时间，并标记未确认信息",
+      "expression_type": "explicit",
+      "explanation": "受访者明确要求列出任务、负责人和截止时间，并强调缺少负责人时不得由系统自行猜测。",
+      "evidence": [
+        {
+          "quote": "我希望系统能明确列出任务、负责人和截止时间；如果会上没有说清负责人，也要标记为待确认，不能自己猜一个人填进去。",
+          "start_char": 227,
+          "end_char": 282,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-002",
+      "description": "自动生成的结论需要返回对应原话、说话人和上下文，以支持快速核对",
+      "expression_type": "explicit",
+      "explanation": "受访者要求每条结论可以返回对应原话及上下文，以便发布前核对和解释依据。",
+      "evidence": [
+        {
+          "quote": "每条结论最好都能点回对应的原话，至少要看到是谁说的和前后几句。这样我发给研发之前可以快速核对，也能在别人追问依据时马上解释，不用重新听完整录音。",
+          "start_char": 344,
+          "end_char": 416,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-003",
+      "description": "已记录的行动项需要会前提醒和状态跟踪，并保留延期等变化",
+      "expression_type": "explicit",
+      "explanation": "受访者指出记录不等于执行，明确提出提醒、状态查看和延期变化留痕需求。",
+      "evidence": [
+        {
+          "quote": "我需要会前提醒负责人，并能看到任务是未开始、进行中还是已完成；如果延期了，也应该保留状态变化，而不是只在纪要里放一行静态文字。",
+          "start_char": 496,
+          "end_char": 559,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-004",
+      "description": "确认后的行动项需要同步至现有项目管理工具，并关联来源会议",
+      "expression_type": "explicit",
+      "explanation": "受访者明确要求把行动项同步至现有任务系统，避免维护两套状态。",
+      "evidence": [
+        {
+          "quote": "确认后的行动项应该同步到我们现在使用的项目管理工具，带上来源会议、负责人和截止时间。团队还是在原来的工具里更新状态，会议纪要只要能关联回来，这样就不会两边重复维护。",
+          "start_char": 611,
+          "end_char": 693,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    }
+  ],
+  "blocked_requirement_count": 0,
+  "metadata": {
+    "provider": "precomputed_demo",
+    "model": "curated-demo-result",
+    "prompt_version": "extraction-v2",
+    "elapsed_ms": 0,
+    "attempt_count": 1
+  }
+}

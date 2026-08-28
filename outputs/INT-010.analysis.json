@@ -1,0 +1,124 @@
+{
+  "interview_id": "INT-010",
+  "participant_id": "UXR-01",
+  "segment": "用户研究员",
+  "candidate_requirements": [
+    {
+      "candidate_id": "CR-001",
+      "description": "准确区分访谈中的说话人，避免将访谈员的问题或诱导性话语误认为用户观点",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表达需要准确区分说话人，并指出错误归因会导致假需求和后续分析错误，且不确定时应标记而非猜测。",
+      "evidence": [
+        {
+          "quote": "第一件事是分清谁在说话。用户研究里，访谈员的问题和受访者回答不能混在一起。如果系统把“你是不是觉得这个流程太复杂”当成用户自己的观点，最后就会得到一个被诱导出来的假需求。",
+          "start_char": 25,
+          "end_char": 110,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        },
+        {
+          "quote": "会，而且更明显。有时候观察员临时追问，或者两个受访者一起参加。说话人一旦归错，后面的标签、引用和用户画像都会跟着错。所以不确定时宁可标出来，也不要自动猜一个名字。",
+          "start_char": 136,
+          "end_char": 217,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-002",
+      "description": "在转写中准确识别专业术语，并突出显示低确定性的词",
+      "expression_type": "explicit",
+      "explanation": "受访者直接提出需要术语表辅助识别，并突出低确定性词汇，以帮助发现转写错误。",
+      "evidence": [
+        {
+          "quote": "我们访谈的是企业软件用户，模块名、内部简称和英文术语很多。有些词转错以后，看起来仍然像一句通顺的话，研究员不熟悉产品就发现不了。最好能使用项目术语表，并把低确定性的词突出显示。",
+          "start_char": 237,
+          "end_char": 325,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-003",
+      "description": "AI生成的洞察必须链接到受访者原话和上下文，以便追溯来源和评估可信度",
+      "expression_type": "explicit",
+      "explanation": "受访者强调洞察必须附有原话和上下文，否则无法判断真实含义和强度，且改写会损害可信度。",
+      "evidence": [
+        {
+          "quote": "AI可以帮我先找候选主题，但任何洞察都必须链接到受访者原话和上下文。只给一句“用户认为配置复杂”是不够的，我需要知道是哪位用户、在什么任务里遇到、原话到底有多强烈。",
+          "start_char": 351,
+          "end_char": 433,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        },
+        {
+          "quote": "同一句“还可以”可能是满意，也可能是委婉地说不好用。只截三个字会误导。我们做汇报时也会引用原话，如果那其实是AI改写的，可信度会有很大问题。",
+          "start_char": 456,
+          "end_char": 526,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-004",
+      "description": "支持跨访谈检索，输入问题能召回多个受访者的相关原文，并保留差异和反例",
+      "expression_type": "explicit",
+      "explanation": "受访者明确希望跨访谈检索能返回原文，并保留反例和差异，而不是只给综合总结。",
+      "evidence": [
+        {
+          "quote": "我会手工高亮，再给片段打标签。分析十几场以后，需要看同一主题在不同访谈里的共同点、反例和用户差异。我希望输入一个问题，就能召回多个受访者的相关原文，而不是只生成一段没有来源的综合总结。",
+          "start_char": 549,
+          "end_char": 641,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        },
+        {
+          "quote": "它可以先归并相似表达，但我需要看到为什么放在一起。研究里反例很重要，不能为了得到一个整齐结论就把不同意见平均掉。",
+          "start_char": 668,
+          "end_char": 724,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-005",
+      "description": "AI辅助归纳时需展示归并理由，最终主题命名和解释由研究员确认",
+      "expression_type": "explicit",
+      "explanation": "受访者要求AI展示归并依据，并保留研究员对最终主题的决策权。",
+      "evidence": [
+        {
+          "quote": "它可以先归并相似表达，但我需要看到为什么放在一起。研究里反例很重要，不能为了得到一个整齐结论就把不同意见平均掉。最终的主题命名和解释，我还是希望由研究员确认。",
+          "start_char": 668,
+          "end_char": 747,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    }
+  ],
+  "blocked_requirement_count": 0,
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "extraction-v2",
+    "elapsed_ms": 5973,
+    "attempt_count": 1
+  }
+}

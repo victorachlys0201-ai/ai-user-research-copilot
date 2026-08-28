@@ -1,0 +1,96 @@
+{
+  "question": "访谈中有没有跨多场会议搜索历史问题的需求？",
+  "plan": {
+    "route": "search",
+    "requirement_ids": [
+      "N06"
+    ],
+    "tool_calls": [
+      {
+        "tool_name": "search_evidence",
+        "operation": null,
+        "requirement_ids": [
+          "N06"
+        ],
+        "segments": [],
+        "value": null,
+        "query": "访谈中有没有跨多场会议搜索历史问题的需求？",
+        "top_k": 3
+      }
+    ],
+    "reasoning_summary": "用户询问是否有跨会议搜索历史问题的需求，这对应标准需求N06，需要检索原始证据确认是否有人提及。"
+  },
+  "tool_results": [
+    {
+      "tool_name": "search_evidence",
+      "query": "访谈中有没有跨多场会议搜索历史问题的需求？",
+      "requirement_ids": [
+        "N06"
+      ],
+      "segments": [],
+      "top_k": 3,
+      "items": [
+        {
+          "requirement_id": "N06",
+          "requirement_name": "跨会议内容检索与关联",
+          "interview_id": "INT-012",
+          "participant_id": "UXR-03",
+          "segment": "用户研究员",
+          "candidate_id": "CR-001",
+          "quote": "做新项目时，我希望先查过去有没有研究过相同问题，哪些用户提到过，以及当时的结论后来有没有变化。结果应该跨不同项目和访谈返回相关片段，而不是让我逐个打开文件夹。",
+          "start_char": 235,
+          "end_char": 314,
+          "retrieval_score": 18.0
+        },
+        {
+          "requirement_id": "N06",
+          "requirement_name": "跨会议内容检索与关联",
+          "interview_id": "INT-006",
+          "participant_id": "SALES-03",
+          "segment": "销售",
+          "candidate_id": "CR-001",
+          "quote": "关键词能搜到一部分，但客户表达会变。比如前面说“权限审批太慢”，后面可能说“上线要等总部开账号”，本质上是同一个阻碍。我希望能跨多场会议找到相关内容，并且按时间看到这个问题怎么变化，而不是只返回含有同一个词的句子。",
+          "start_char": 133,
+          "end_char": 240,
+          "retrieval_score": 17.0
+        },
+        {
+          "requirement_id": "N06",
+          "requirement_name": "跨会议内容检索与关联",
+          "interview_id": "INT-010",
+          "participant_id": "UXR-01",
+          "segment": "用户研究员",
+          "candidate_id": "CR-004",
+          "quote": "我会手工高亮，再给片段打标签。分析十几场以后，需要看同一主题在不同访谈里的共同点、反例和用户差异。我希望输入一个问题，就能召回多个受访者的相关原文，而不是只生成一段没有来源的综合总结。",
+          "start_char": 549,
+          "end_char": 641,
+          "retrieval_score": 16.0
+        }
+      ]
+    }
+  ],
+  "answer": "检索到3条独立受访者证据：\n- UXR-03（用户研究员，INT-012，N06「跨会议内容检索与关联」）：“做新项目时，我希望先查过去有没有研究过相同问题，哪些用户提到过，以及当时的结论后来有没有变化。结果应该跨不同项目和访谈返回相关片段，而不是让我逐个打开文件夹。”\n- SALES-03（销售，INT-006，N06「跨会议内容检索与关联」）：“关键词能搜到一部分，但客户表达会变。比如前面说“权限审批太慢”，后面可能说“上线要等总部开账号”，本质上是同一个阻碍。我希望能跨多场会议找到相关内容，并且按时间看到这个问题怎么变化，而不是只返回含有同一个词的句子。”\n- UXR-01（用户研究员，INT-010，N06「跨会议内容检索与关联」）：“我会手工高亮，再给片段打标签。分析十几场以后，需要看同一主题在不同访谈里的共同点、反例和用户差异。我希望输入一个问题，就能召回多个受访者的相关原文，而不是只生成一段没有来源的综合总结。”",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 1860,
+    "attempt_count": 1
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "interview_id": "INT-009",
+  "participant_id": "CONSULT-03",
+  "segment": "咨询顾问",
+  "source_prompt_version": "extraction-v2",
+  "mappings": [
+    {
+      "candidate_id": "CR-001",
+      "status": "assigned",
+      "requirement_id": "N02",
+      "reason": "候选主要目标是准确转写多语言、地区差异和缩写，并支持术语绑定和歧义人工确认，属于专业术语与多语言识别的范畴。标准N02定义涵盖行业术语、缩写、外语及混合语言表达，纳入条件包括中英文混合和不同口音或专业语境影响文字准确性。候选中的术语绑定和人工确认是N02的细化或边界处理，没有独立于术语识别的第二目标。",
+      "alternative_requirement_ids": [
+        "N01",
+        "N03"
+      ]
+    },
+    {
+      "candidate_id": "CR-002",
+      "status": "assigned",
+      "requirement_id": "N11",
+      "reason": "候选明确要求按材料类型和角色进行细粒度访问控制，区分原始录音、逐字稿、摘要和报告，符合N11定义的控制不同角色对原始录音、逐字稿、纪要、洞察和分享链接的访问范围。纳入条件包括按角色配置查看和分享权限。候选未涉及数据保留期限或删除，因此不属于N12。",
+      "alternative_requirement_ids": [
+        "N12",
+        "N05"
+      ]
+    },
+    {
+      "candidate_id": "CR-003",
+      "status": "unmatched",
+      "requirement_id": null,
+      "reason": "候选要求系统将外部材料中的命令性文本当作普通内容处理，不执行指令。这属于通用安全原则或数据处理规则，没有对应标准需求中的具体用户任务。标准需求均未定义此类安全处理任务，因此无法归入任何标准需求。",
+      "alternative_requirement_ids": []
+    },
+    {
+      "candidate_id": "CR-004",
+      "status": "assigned",
+      "requirement_id": "N12",
+      "reason": "候选要求记录不同材料的保留期限，并在到期时提醒或按规则删除，符合N12定义的管理数据用途、保存期限、删除及相关治理要求。纳入条件包括按期限自动删除原始内容。候选未涉及访问权限控制，因此不属于N11。",
+      "alternative_requirement_ids": [
+        "N11"
+      ]
+    },
+    {
+      "candidate_id": "CR-005",
+      "status": "unmatched",
+      "requirement_id": null,
+      "reason": "候选强调权限控制和数据删除是独立机制，不能合并。这本身不是用户任务，而是对两个标准需求边界的澄清。候选没有提出新的具体用户目标，且标准需求N11和N12分别覆盖权限和删除，但候选并未要求实现其中任何一个，而是要求两者独立管理。根据规则，若候选同时涉及两个独立标准目标，不得强制归并，应设为unmatched。",
+      "alternative_requirement_ids": [
+        "N11",
+        "N12"
+      ]
+    }
+  ],
+  "excluded_candidate_ids": [],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "mapping-v2",
+    "elapsed_ms": 5536,
+    "attempt_count": 1
+  }
+}

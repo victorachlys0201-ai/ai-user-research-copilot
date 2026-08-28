@@ -1,0 +1,96 @@
+{
+  "question": "有没有人希望会议结束后自动从日历和会议平台获取内容？",
+  "plan": {
+    "route": "search",
+    "requirement_ids": [
+      "N09"
+    ],
+    "tool_calls": [
+      {
+        "tool_name": "search_evidence",
+        "operation": null,
+        "requirement_ids": [
+          "N09"
+        ],
+        "segments": [],
+        "value": null,
+        "query": "有没有人希望会议结束后自动从日历和会议平台获取内容？",
+        "top_k": 3
+      }
+    ],
+    "reasoning_summary": "用户询问是否有人提出过该需求，需要检索原始证据，因此选择search。"
+  },
+  "tool_results": [
+    {
+      "tool_name": "search_evidence",
+      "query": "有没有人希望会议结束后自动从日历和会议平台获取内容？",
+      "requirement_ids": [
+        "N09"
+      ],
+      "segments": [],
+      "top_k": 3,
+      "items": [
+        {
+          "requirement_id": "N09",
+          "requirement_name": "会议平台与日历自动接入",
+          "interview_id": "INT-003",
+          "participant_id": "PM-03",
+          "segment": "产品经理",
+          "candidate_id": "CR-004",
+          "quote": "现在要先从会议平台下载录音，再到纪要工具里上传。有时一天四五场会，光找文件和对应会议名称就很烦。我希望日历里的会议结束后能自动进入待处理列表，参与人和会议标题也一起带过来，我只需要确认要不要分析。",
+          "start_char": 594,
+          "end_char": 692,
+          "retrieval_score": 28.0
+        },
+        {
+          "requirement_id": "N09",
+          "requirement_name": "会议平台与日历自动接入",
+          "interview_id": "INT-008",
+          "participant_id": "CONSULT-02",
+          "segment": "咨询顾问",
+          "candidate_id": "CR-003",
+          "quote": "我希望会议和日历能自动关联，结束后出现在项目待处理列表里，参会人和会议主题也带进来。",
+          "start_char": 417,
+          "end_char": 459,
+          "retrieval_score": 23.0
+        },
+        {
+          "requirement_id": "N09",
+          "requirement_name": "会议平台与日历自动接入",
+          "interview_id": "INT-004",
+          "participant_id": "SALES-01",
+          "segment": "销售",
+          "candidate_id": "CR-006",
+          "quote": "我希望客户会议结束后自动出现在待处理列表里，日历中的客户名称和参会人也能带过来。",
+          "start_char": 642,
+          "end_char": 682,
+          "retrieval_score": 21.0
+        }
+      ]
+    }
+  ],
+  "answer": "检索到3条独立受访者证据：\n- PM-03（产品经理，INT-003，N09「会议平台与日历自动接入」）：“现在要先从会议平台下载录音，再到纪要工具里上传。有时一天四五场会，光找文件和对应会议名称就很烦。我希望日历里的会议结束后能自动进入待处理列表，参与人和会议标题也一起带过来，我只需要确认要不要分析。”\n- CONSULT-02（咨询顾问，INT-008，N09「会议平台与日历自动接入」）：“我希望会议和日历能自动关联，结束后出现在项目待处理列表里，参会人和会议主题也带进来。”\n- SALES-01（销售，INT-004，N09「会议平台与日历自动接入」）：“我希望客户会议结束后自动出现在待处理列表里，日历中的客户名称和参会人也能带过来。”",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 1949,
+    "attempt_count": 1
+  }
+}

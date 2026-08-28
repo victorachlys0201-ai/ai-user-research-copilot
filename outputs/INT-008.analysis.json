@@ -1,0 +1,100 @@
+{
+  "interview_id": "INT-008",
+  "participant_id": "CONSULT-02",
+  "segment": "咨询顾问",
+  "candidate_requirements": [
+    {
+      "candidate_id": "CR-001",
+      "description": "从长会议中准确识别最终决策、未解决分歧和行动项，行动项需包含负责人和时间，并以最后确认的版本为准",
+      "expression_type": "explicit",
+      "explanation": "受访者明确列出需要识别的关键信息类型，并强调行动项必须包含负责人和时间，且以最终确认版本为准，这直接表达了需求。",
+      "evidence": [
+        {
+          "quote": "最需要的是最终决策、未解决分歧和行动项。行动项要包含负责人和时间，如果只是写“后续优化沟通机制”，这种话基本不能执行。长会议里同一件事可能改口两三次，系统要以最后确认的版本为准。",
+          "start_char": 141,
+          "end_char": 230,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-002",
+      "description": "每条决策和争议都能展开原始发言和前后文，以便核对是否为正式结论",
+      "expression_type": "explicit",
+      "explanation": "受访者明确要求查看原始发言和上下文，以验证结论的正式性，这是对可追溯性的需求。",
+      "evidence": [
+        {
+          "quote": "我希望每条决策和争议都能展开原始发言和前后文，让我确认这是不是正式结论，而不是某个人随口提出的建议。",
+          "start_char": 297,
+          "end_char": 347,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-003",
+      "description": "会议与日历自动关联，会议结束后自动出现在项目待处理列表，并自动带入参会人和会议主题",
+      "expression_type": "explicit",
+      "explanation": "受访者直接表达了希望自动关联日历和项目列表，减少手动操作的需求。",
+      "evidence": [
+        {
+          "quote": "我希望会议和日历能自动关联，结束后出现在项目待处理列表里，参会人和会议主题也带进来。",
+          "start_char": 417,
+          "end_char": 459,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-004",
+      "description": "支持自定义客户交付模板，包括字段、顺序和必填项，并能将配置复制到同一项目的其他会议",
+      "expression_type": "explicit",
+      "explanation": "受访者明确说明需要自定义模板字段、顺序和必填项，并希望配置可复用，这是对模板灵活性的需求。",
+      "evidence": [
+        {
+          "quote": "每个客户的交付模板都不一样。有的按部门写，有的按议题写，还有的必须区分事实、判断和建议。我们需要自定义字段、顺序和必填项，最好能把一套配置复制到同一项目的其他会议。",
+          "start_char": 562,
+          "end_char": 644,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-005",
+      "description": "减少找文件、改名字和手工上传等操作，但保留项目负责人对会议是否可处理的确认环节",
+      "expression_type": "mixed",
+      "explanation": "受访者既表达了减少手动操作的需求（implicit），又明确要求保留人工确认环节（explicit），因此为mixed。",
+      "evidence": [
+        {
+          "quote": "客户有些内部讨论不能处理，还是要由项目负责人确认。重点是减少找文件、改名字和手工上传，不是取消人的判断。",
+          "start_char": 488,
+          "end_char": 540,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    }
+  ],
+  "blocked_requirement_count": 0,
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "extraction-v2",
+    "elapsed_ms": 4865,
+    "attempt_count": 1
+  }
+}

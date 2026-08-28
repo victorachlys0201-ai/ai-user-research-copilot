@@ -1,0 +1,310 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/ai-research-copilot/research-data.schema.json",
+  "title": "AI用户研究 Copilot 核心数据Schema",
+  "type": "object",
+  "required": [
+    "project",
+    "participants",
+    "interviews",
+    "evidence_spans",
+    "candidate_requirements",
+    "standard_requirements",
+    "assignments"
+  ],
+  "properties": {
+    "project": { "$ref": "#/$defs/researchProject" },
+    "participants": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/participant" }
+    },
+    "interviews": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/interview" }
+    },
+    "evidence_spans": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/evidenceSpan" }
+    },
+    "candidate_requirements": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/candidateRequirement" }
+    },
+    "standard_requirements": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/standardRequirement" }
+    },
+    "assignments": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/requirementAssignment" }
+    },
+    "agent_answers": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/agentAnswer" },
+      "default": []
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "researchProject": {
+      "type": "object",
+      "required": ["project_id", "name", "research_topic", "data_origin"],
+      "properties": {
+        "project_id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "research_topic": { "type": "string", "minLength": 1 },
+        "description": { "type": "string" },
+        "data_origin": {
+          "type": "string",
+          "enum": ["synthetic_demo", "session_upload"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "participant": {
+      "type": "object",
+      "required": ["participant_id", "segment", "background"],
+      "properties": {
+        "participant_id": { "type": "string", "minLength": 1 },
+        "segment": { "type": "string", "minLength": 1 },
+        "background": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false
+    },
+    "interview": {
+      "type": "object",
+      "required": [
+        "interview_id",
+        "project_id",
+        "participant_id",
+        "title",
+        "transcript",
+        "source",
+        "analysis_status"
+      ],
+      "properties": {
+        "interview_id": { "type": "string", "minLength": 1 },
+        "project_id": { "type": "string", "minLength": 1 },
+        "participant_id": { "type": "string", "minLength": 1 },
+        "title": { "type": "string", "minLength": 1 },
+        "transcript": { "type": "string", "minLength": 1 },
+        "source": {
+          "type": "string",
+          "enum": ["synthetic_demo", "session_upload"]
+        },
+        "analysis_status": {
+          "type": "string",
+          "enum": ["pending", "processing", "completed", "failed"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "evidenceSpan": {
+      "type": "object",
+      "required": [
+        "evidence_id",
+        "interview_id",
+        "speaker_role",
+        "quote",
+        "start_char",
+        "end_char",
+        "validation_status"
+      ],
+      "properties": {
+        "evidence_id": { "type": "string", "minLength": 1 },
+        "interview_id": { "type": "string", "minLength": 1 },
+        "speaker_role": {
+          "type": "string",
+          "enum": ["interviewer", "respondent", "unknown"]
+        },
+        "quote": { "type": "string", "minLength": 1 },
+        "start_char": { "type": "integer", "minimum": 0 },
+        "end_char": { "type": "integer", "minimum": 1 },
+        "validation_status": {
+          "type": "string",
+          "enum": ["pending", "valid", "invalid"]
+        },
+        "validation_reason": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "candidateRequirement": {
+      "type": "object",
+      "required": [
+        "candidate_id",
+        "interview_id",
+        "description",
+        "expression_type",
+        "evidence_ids",
+        "review_status"
+      ],
+      "properties": {
+        "candidate_id": { "type": "string", "minLength": 1 },
+        "interview_id": { "type": "string", "minLength": 1 },
+        "description": { "type": "string", "minLength": 1 },
+        "expression_type": {
+          "type": "string",
+          "enum": ["explicit", "implicit", "mixed"]
+        },
+        "evidence_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "explanation": { "type": "string" },
+        "review_status": {
+          "type": "string",
+          "enum": ["pending", "confirmed", "modified", "rejected"]
+        },
+        "review_notes": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "standardRequirement": {
+      "type": "object",
+      "required": [
+        "requirement_id",
+        "theme",
+        "name",
+        "definition",
+        "inclusion_criteria",
+        "exclusion_criteria",
+        "confused_with"
+      ],
+      "properties": {
+        "requirement_id": {
+          "type": "string",
+          "pattern": "^N(0[1-9]|1[0-2])$"
+        },
+        "theme": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "definition": { "type": "string", "minLength": 1 },
+        "inclusion_criteria": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "exclusion_criteria": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "confused_with": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^N(0[1-9]|1[0-2])$" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "requirementAssignment": {
+      "type": "object",
+      "required": ["assignment_id", "candidate_id", "status", "decision_source", "reason"],
+      "properties": {
+        "assignment_id": { "type": "string", "minLength": 1 },
+        "candidate_id": { "type": "string", "minLength": 1 },
+        "status": {
+          "type": "string",
+          "enum": ["assigned", "unmatched"]
+        },
+        "standard_requirement_id": {
+          "oneOf": [
+            { "type": "string", "pattern": "^N(0[1-9]|1[0-2])$" },
+            { "type": "null" }
+          ]
+        },
+        "decision_source": {
+          "type": "string",
+          "enum": ["ai", "user"]
+        },
+        "reason": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": { "status": { "const": "assigned" } },
+            "required": ["status"]
+          },
+          "then": {
+            "required": ["standard_requirement_id"],
+            "properties": {
+              "standard_requirement_id": { "type": "string" }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": { "status": { "const": "unmatched" } },
+            "required": ["status"]
+          },
+          "then": {
+            "properties": {
+              "standard_requirement_id": { "type": "null" }
+            }
+          }
+        }
+      ]
+    },
+    "agentAnswer": {
+      "type": "object",
+      "required": [
+        "answer_id",
+        "project_id",
+        "question",
+        "route",
+        "tools_used",
+        "answer",
+        "evidence_ids",
+        "statistics",
+        "limitations"
+      ],
+      "properties": {
+        "answer_id": { "type": "string", "minLength": 1 },
+        "project_id": { "type": "string", "minLength": 1 },
+        "question": { "type": "string", "minLength": 1 },
+        "route": {
+          "type": "string",
+          "enum": ["direct", "search", "aggregate", "combined", "refuse"]
+        },
+        "tools_used": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": ["search_evidence", "aggregate_requirements"]
+          }
+        },
+        "filters": { "type": "object" },
+        "answer": { "type": "string" },
+        "evidence_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string" }
+        },
+        "statistics": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "value", "unit"],
+            "properties": {
+              "name": { "type": "string" },
+              "value": { "type": "number" },
+              "unit": { "type": "string" },
+              "numerator": { "type": "number" },
+              "denominator": { "type": "number" }
+            },
+            "additionalProperties": false
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
+

@@ -1,0 +1,50 @@
+{
+  "interview_id": "INT-011",
+  "participant_id": "UXR-02",
+  "segment": "用户研究员",
+  "source_prompt_version": "extraction-v2",
+  "mappings": [
+    {
+      "candidate_id": "CR-001",
+      "status": "assigned",
+      "requirement_id": "N10",
+      "reason": "候选描述为配置研究记录模板的字段、顺序和必填规则并保存为团队模板，符合N10自定义模板、字段和工作流的定义与纳入条件（增加团队特有字段、为不同会议类型配置不同模板）。",
+      "alternative_requirement_ids": [
+        "N03"
+      ]
+    },
+    {
+      "candidate_id": "CR-002",
+      "status": "assigned",
+      "requirement_id": "N12",
+      "reason": "候选描述涉及记录数据授权范围、保存期限、删除规则，并区分处理原始录音、逐字稿和匿名洞察，完全符合N12录音授权、数据保留与删除的定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N11"
+      ]
+    },
+    {
+      "candidate_id": "CR-003",
+      "status": "assigned",
+      "requirement_id": "N12",
+      "reason": "候选描述为授权到期时提醒研究负责人确认处理，属于N12数据保留与删除中的管理保存期限和删除规则的细化，且没有独立于N12的第二个目标。",
+      "alternative_requirement_ids": []
+    },
+    {
+      "candidate_id": "CR-004",
+      "status": "assigned",
+      "requirement_id": "N10",
+      "reason": "候选描述为系统提供研究类型建议但由用户选择启用字段，强调自定义和可复用，符合N10自定义模板、字段和工作流的定义，属于N10的边界条件或细化。",
+      "alternative_requirement_ids": [
+        "N03"
+      ]
+    }
+  ],
+  "excluded_candidate_ids": [],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "mapping-v2",
+    "elapsed_ms": 3122,
+    "attempt_count": 1
+  }
+}

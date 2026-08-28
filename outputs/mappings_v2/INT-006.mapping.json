@@ -1,0 +1,71 @@
+{
+  "interview_id": "INT-006",
+  "participant_id": "SALES-03",
+  "segment": "销售",
+  "source_prompt_version": "extraction-v2",
+  "mappings": [
+    {
+      "candidate_id": "CR-001",
+      "status": "assigned",
+      "requirement_id": "N06",
+      "reason": "候选明确要求跨多场会议检索相关内容，并按时间追踪同一问题的演变，符合N06'跨会议内容检索与关联'的定义和纳入条件（查找同一客户过去是否提过类似问题、追踪某项决策在不同会议中的变化）。",
+      "alternative_requirement_ids": [
+        "N05"
+      ]
+    },
+    {
+      "candidate_id": "CR-002",
+      "status": "assigned",
+      "requirement_id": "N08",
+      "reason": "候选要求将会议中有价值的信息（客户需求、异议、续约条件、承诺的下一步）在用户确认后同步到客户档案，符合N08'任务和客户信息同步至业务系统'的定义和纳入条件（将客户异议和下一步同步至CRM）。",
+      "alternative_requirement_ids": [
+        "N04",
+        "N07"
+      ]
+    },
+    {
+      "candidate_id": "CR-003",
+      "status": "assigned",
+      "requirement_id": "N11",
+      "reason": "候选要求按内容控制访问范围，而非整场会议公开或私密，符合N11'细粒度访问权限与安全分享'的定义和纳入条件（按角色配置查看和分享权限、限制外部人员查看敏感内容）。",
+      "alternative_requirement_ids": [
+        "N12"
+      ]
+    },
+    {
+      "candidate_id": "CR-004",
+      "status": "assigned",
+      "requirement_id": "N11",
+      "reason": "候选要求分享时区分结论、片段或全部原文，并控制原始录音和完整逐字稿的开放，符合N11'细粒度访问权限与安全分享'的定义和纳入条件（只分享结论而不暴露原始录音、按角色配置查看和分享权限）。",
+      "alternative_requirement_ids": [
+        "N05"
+      ]
+    },
+    {
+      "candidate_id": "CR-005",
+      "status": "assigned",
+      "requirement_id": "N12",
+      "reason": "候选要求记录客户对录音和纪要的授权范围，并在到期后按约定自动删除原始材料，符合N12'录音授权、数据保留与删除'的定义和纳入条件（记录参会者是否同意录音或AI处理、按期限自动删除原始内容）。",
+      "alternative_requirement_ids": [
+        "N11"
+      ]
+    },
+    {
+      "candidate_id": "CR-006",
+      "status": "assigned",
+      "requirement_id": "N12",
+      "reason": "候选要求明确告知当前数据的保存和删除规则，根据客户同意用途决定是否保留摘要，符合N12'录音授权、数据保留与删除'的定义和纳入条件（限制数据用途和保存范围、按期限自动删除原始内容）。",
+      "alternative_requirement_ids": [
+        "N11"
+      ]
+    }
+  ],
+  "excluded_candidate_ids": [],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "mapping-v2",
+    "elapsed_ms": 4003,
+    "attempt_count": 1
+  }
+}

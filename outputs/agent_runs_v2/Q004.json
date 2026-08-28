@@ -1,0 +1,34 @@
+{
+  "question": "独立用户数和需求提及数有什么区别？",
+  "plan": {
+    "route": "direct",
+    "requirement_ids": [],
+    "tool_calls": [],
+    "reasoning_summary": "用户询问统计口径定义，属于标准需求定义解释，无需调用工具。"
+  },
+  "tool_results": [],
+  "answer": "独立用户数统计至少一次提及某需求的不同受访者人数；需求提及数统计审核通过并归并到该需求的有效候选数量。同一受访者可以贡献多次提及，但独立用户数只计一人。",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 1872,
+    "attempt_count": 1
+  }
+}

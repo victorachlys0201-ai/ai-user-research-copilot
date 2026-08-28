@@ -1,0 +1,124 @@
+{
+  "interview_id": "INT-002",
+  "participant_id": "PM-02",
+  "segment": "产品经理",
+  "candidate_requirements": [
+    {
+      "candidate_id": "CR-001",
+      "description": "准确识别会议中不同角色的发言归属，避免将内部同事的发言误记为客户发言",
+      "expression_type": "explicit",
+      "explanation": "受访者明确描述了说话人归错的问题及其影响，并表达了对准确识别角色归属的需求。",
+      "evidence": [
+        {
+          "quote": "两个人接着说或者互相打断时，它经常把算法同事的解释记到客户名下。上次客户只是问能不能支持某种部署方式，纪要却写成“客户确认采用该方案”，就是因为说话人归错了。最后我们只能重新听录音确认。",
+          "start_char": 145,
+          "end_char": 238,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        },
+        {
+          "quote": "如果一个观点属于客户，我会把它当外部需求；如果是内部同事说的，就可能只是解决思路。所以我宁愿系统标记“说话人不确定”，也不要很自信地分错人。",
+          "start_char": 282,
+          "end_char": 352,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-002",
+      "description": "当说话人识别不确定时，系统应标记不确定性并允许用户手动确认，而不是自信地给出错误归属",
+      "expression_type": "explicit",
+      "explanation": "受访者明确要求系统在不确定时暴露不确定性，并提供手动确认的机制。",
+      "evidence": [
+        {
+          "quote": "所以我宁愿系统标记“说话人不确定”，也不要很自信地分错人。",
+          "start_char": 323,
+          "end_char": 352,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        },
+        {
+          "quote": "可以把那一段标出来，让我选择是谁说的。哪怕需要我确认两三处，也比悄悄归错要好。",
+          "start_char": 819,
+          "end_char": 858,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-003",
+      "description": "支持团队自定义会议纪要模板和字段，以适应不同会议类型（如模型评审、客户沟通）的特定信息需求",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表达了自定义模板和字段的需求，并指出不同会议类型需要不同规则。",
+      "evidence": [
+        {
+          "quote": "我们团队有一套自己的评审框架，除了结论和行动项，还会记模型指标、风险、外部依赖、是否需要灰度这些字段。通用纪要通常没有这些。我希望团队能自己配置模板和字段，而且不同会议可以套不同的规则。",
+          "start_char": 384,
+          "end_char": 477,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        },
+        {
+          "quote": "比如模型评审和客户沟通虽然都谈AI，但我们关注的信息完全不同。如果每次都要重新写提示词，那维护成本也不低。",
+          "start_char": 547,
+          "end_char": 600,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-004",
+      "description": "配置好的模板和规则应可重复使用，避免每次会议都重新设置或编写提示词",
+      "expression_type": "explicit",
+      "explanation": "受访者强调配置的可复用性，以降低维护成本。",
+      "evidence": [
+        {
+          "quote": "关键不是一定要多聪明，而是配置过一次之后团队能重复用。比如模型评审和客户沟通虽然都谈AI，但我们关注的信息完全不同。如果每次都要重新写提示词，那维护成本也不低。",
+          "start_char": 520,
+          "end_char": 600,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-005",
+      "description": "在用户手动确认某段发言的说话人后，系统应能自动修正同一场会议中后续相似声音的归属",
+      "expression_type": "explicit",
+      "explanation": "受访者明确提出了在确认后自动修正相似声音的期望，但将其视为体验优化。",
+      "evidence": [
+        {
+          "quote": "确认之后，同一场会后面的相似声音最好能跟着修正，但这属于体验优化，首先还是要把不确定性暴露出来。",
+          "start_char": 858,
+          "end_char": 906,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    }
+  ],
+  "blocked_requirement_count": 0,
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "extraction-v2",
+    "elapsed_ms": 7715,
+    "attempt_count": 1
+  }
+}

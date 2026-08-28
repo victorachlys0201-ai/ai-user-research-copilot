@@ -1,0 +1,55 @@
+{
+  "interview_id": "INT-002",
+  "participant_id": "PM-02",
+  "segment": "产品经理",
+  "source_prompt_version": "extraction-v2",
+  "mappings": [
+    {
+      "candidate_id": "CR-001",
+      "status": "assigned",
+      "requirement_id": "N01",
+      "reason": "候选描述和证据均聚焦于准确区分不同发言人及其角色，避免将内部同事的发言误记为客户发言，符合N01的定义和纳入标准。",
+      "alternative_requirement_ids": [
+        "N02"
+      ]
+    },
+    {
+      "candidate_id": "CR-002",
+      "status": "assigned",
+      "requirement_id": "N01",
+      "reason": "候选要求当说话人识别不确定时标记不确定性并允许手动确认，是N01（说话人识别）的边界条件和异常处理，没有独立于N01的用户目标。",
+      "alternative_requirement_ids": []
+    },
+    {
+      "candidate_id": "CR-003",
+      "status": "assigned",
+      "requirement_id": "N10",
+      "reason": "候选明确要求团队自定义会议纪要模板和字段以适应不同会议类型，符合N10的定义和纳入标准。",
+      "alternative_requirement_ids": [
+        "N03"
+      ]
+    },
+    {
+      "candidate_id": "CR-004",
+      "status": "assigned",
+      "requirement_id": "N10",
+      "reason": "候选强调配置好的模板和规则可重复使用，是N10（自定义模板、字段和工作流）的细化，没有独立于N10的目标。",
+      "alternative_requirement_ids": []
+    },
+    {
+      "candidate_id": "CR-005",
+      "status": "assigned",
+      "requirement_id": "N01",
+      "reason": "候选要求手动确认后自动修正后续相似声音的归属，是N01（说话人识别）的边界条件和异常处理，且没有第二个独立目标。",
+      "alternative_requirement_ids": []
+    }
+  ],
+  "excluded_candidate_ids": [],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "mapping-v2",
+    "elapsed_ms": 3920,
+    "attempt_count": 1
+  }
+}

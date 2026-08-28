@@ -1,0 +1,91 @@
+{
+  "interview_id": "INT-003",
+  "participant_id": "PM-03",
+  "segment": "产品经理",
+  "candidate_requirements": [
+    {
+      "candidate_id": "CR-001",
+      "description": "从会议讨论中准确识别明确承诺的任务，包括负责人、截止时间和依赖关系，排除非承诺性表述",
+      "expression_type": "explicit",
+      "explanation": "受访者明确要求识别任务时需区分承诺与非承诺，并提取负责人、截止时间、依赖关系，这是对任务识别功能的具体需求。",
+      "evidence": [
+        {
+          "quote": "先把会议里真正确定的任务识别出来，包括谁负责、什么时候完成，以及依赖谁。讨论里经常出现“可以考虑”“可能需要”，这些不能都算任务。只有明确承诺过的内容，才应该进入行动项。",
+          "start_char": 155,
+          "end_char": 240,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-002",
+      "description": "对已识别的行动项进行状态跟踪，并在临近截止日期时提醒负责人",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表达需要行动项状态管理和到期提醒，以推动承诺闭环，这是对后续跟踪功能的需求。",
+      "evidence": [
+        {
+          "quote": "至少要能看到行动项是待处理、进行中还是完成，快到期时提醒负责人。这样会议工具才不是生成完一份文档就结束，而是真正帮助我们把会上的承诺闭环。",
+          "start_char": 375,
+          "end_char": 444,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-003",
+      "description": "将确认的行动项同步到现有任务管理工具，并保持会议纪要关联，避免重复维护",
+      "expression_type": "explicit",
+      "explanation": "受访者明确要求与现有任务工具集成，同步行动项并保持双向关联，避免重复操作，这是对集成和同步的需求。",
+      "evidence": [
+        {
+          "quote": "我不希望再维护一套新的任务系统。确认过的行动项应该同步到我们现有的任务工具，带上来源会议和负责人。任务状态可以在原来的系统里更新，会议纪要这边只要能关联回来，不要两边各改一遍。",
+          "start_char": 477,
+          "end_char": 565,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-004",
+      "description": "会议结束后自动将会议信息（如参与人、标题）带入待处理列表，供用户确认是否分析，省去手动下载和上传的步骤",
+      "expression_type": "explicit",
+      "explanation": "受访者明确希望自动化会议信息导入，并保留人工确认环节，以节省手动操作，这是对自动化流程的需求。",
+      "evidence": [
+        {
+          "quote": "现在要先从会议平台下载录音，再到纪要工具里上传。有时一天四五场会，光找文件和对应会议名称就很烦。我希望日历里的会议结束后能自动进入待处理列表，参与人和会议标题也一起带过来，我只需要确认要不要分析。",
+          "start_char": 594,
+          "end_char": 692,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        },
+        {
+          "quote": "所以我说进入待处理列表，而不是全部直接分析。像临时闲聊或者一对一沟通，我可能不需要纪要。让我确认一下成本不高，但手工下载、改名、上传这一串动作可以省掉。",
+          "start_char": 721,
+          "end_char": 797,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    }
+  ],
+  "blocked_requirement_count": 0,
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "extraction-v2",
+    "elapsed_ms": 4622,
+    "attempt_count": 1
+  }
+}

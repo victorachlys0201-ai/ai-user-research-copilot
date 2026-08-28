@@ -1,0 +1,117 @@
+{
+  "interview_id": "INT-006",
+  "participant_id": "SALES-03",
+  "segment": "销售",
+  "candidate_requirements": [
+    {
+      "candidate_id": "CR-001",
+      "description": "能够跨多场会议检索相关内容，并按时间追踪同一问题的演变，而非仅按关键词匹配",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表示需要跨会议检索语义相关的内容，并查看问题随时间的变化，这超出了关键词搜索的能力。",
+      "evidence": [
+        {
+          "quote": "关键词能搜到一部分，但客户表达会变。比如前面说“权限审批太慢”，后面可能说“上线要等总部开账号”，本质上是同一个阻碍。我希望能跨多场会议找到相关内容，并且按时间看到这个问题怎么变化，而不是只返回含有同一个词的句子。",
+          "start_char": 133,
+          "end_char": 240,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-002",
+      "description": "在用户确认后，将会议中有价值的信息（如客户需求、异议、续约条件、承诺的下一步）自动同步到客户档案，避免手动复制和版本不一致",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表达了希望确认后同步信息到客户档案的需求，并指出了当前多版本不一致的问题。",
+      "evidence": [
+        {
+          "quote": "有价值的信息最后还是要进客户档案。客户的新需求、异议、续约条件和我们承诺的下一步，如果能在我确认后同步过去，就不用再复制。现在个人笔记、会议纪要和客户系统里经常是三个版本。",
+          "start_char": 263,
+          "end_char": 349,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-003",
+      "description": "能够按内容控制访问范围，而非仅整场会议公开或私密，例如产品同事可见需求摘要，但报价和合同讨论仅销售负责人可见",
+      "expression_type": "explicit",
+      "explanation": "受访者明确要求按内容细分访问权限，而不是简单的整场会议公开或私密。",
+      "evidence": [
+        {
+          "quote": "不适合。产品同事可以看到客户需求和问题摘要，但报价、合同讨论和某些客户内部信息只能销售负责人看。我们需要按内容控制访问范围，而不是整场会议只有“公开”或“私密”两个选项。",
+          "start_char": 376,
+          "end_char": 461,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-004",
+      "description": "分享会议内容时，能够明确区分并控制分享的是结论、片段还是全部原文，且原始录音和完整逐字稿不一定随结论一起开放",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表示需要控制分享粒度，并清楚标识分享内容包含哪些部分。",
+      "evidence": [
+        {
+          "quote": "可以分享结论，但原始录音和完整逐字稿不一定能一起开放。有时候我只想让产品看到“客户需要某项权限能力”，不希望分享前后涉及价格的对话。所以分享链接也要清楚它包含的是结论、片段还是全部原文。",
+          "start_char": 484,
+          "end_char": 577,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-005",
+      "description": "系统需要记录客户对录音和纪要的授权范围，并在到期后按约定自动删除原始材料，不能仅依赖销售个人记忆",
+      "expression_type": "explicit",
+      "explanation": "受访者明确要求系统记录授权范围并自动执行删除，以减轻销售负担并确保合规。",
+      "evidence": [
+        {
+          "quote": "有些客户在会前会说明可以生成纪要，但原始录音只能保留三十天；也有客户完全不同意录音。工具需要记录当时的授权范围，并在到期后按约定删除原始材料，不能只靠销售自己记着。",
+          "start_char": 601,
+          "end_char": 683,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-006",
+      "description": "系统需要明确告知当前数据的保存和删除规则，根据客户同意用途决定是否保留摘要，不能默认永久保存",
+      "expression_type": "explicit",
+      "explanation": "受访者明确要求系统透明化数据保留规则，并支持不同客户的不同要求。",
+      "evidence": [
+        {
+          "quote": "要看客户同意的用途。有的允许保留确认后的业务结论，有的要求相关内容一起删。系统至少要让我知道当前是哪种规则，不能默认所有数据都永久保存。",
+          "start_char": 709,
+          "end_char": 777,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    }
+  ],
+  "blocked_requirement_count": 0,
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "extraction-v2",
+    "elapsed_ms": 6109,
+    "attempt_count": 1
+  }
+}

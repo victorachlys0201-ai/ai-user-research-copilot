@@ -1,0 +1,54 @@
+{
+  "interview_id": "INT-003",
+  "participant_id": "PM-03",
+  "segment": "产品经理",
+  "source_prompt_version": "extraction-v2",
+  "mappings": [
+    {
+      "candidate_id": "CR-001",
+      "status": "assigned",
+      "requirement_id": "N04",
+      "reason": "候选主要目标是准确识别明确承诺的任务（负责人、截止时间、依赖关系），并排除非承诺性表述，完全符合N04“决策、行动项及负责人提取”的定义和纳入标准。",
+      "alternative_requirement_ids": [
+        "N03",
+        "N07"
+      ]
+    },
+    {
+      "candidate_id": "CR-002",
+      "status": "assigned",
+      "requirement_id": "N07",
+      "reason": "候选明确要求对已识别的行动项进行状态跟踪和截止日期提醒，属于N07“会后待办提醒与进度跟踪”的核心任务，与N04的提取任务不同。",
+      "alternative_requirement_ids": [
+        "N04"
+      ]
+    },
+    {
+      "candidate_id": "CR-003",
+      "status": "assigned",
+      "requirement_id": "N08",
+      "reason": "候选要求将行动项同步到现有任务管理工具并保持关联，避免重复维护，完全符合N08“任务和客户信息同步至业务系统”的定义和纳入标准。",
+      "alternative_requirement_ids": [
+        "N07",
+        "N04"
+      ]
+    },
+    {
+      "candidate_id": "CR-004",
+      "status": "assigned",
+      "requirement_id": "N09",
+      "reason": "候选要求会议结束后自动从日历带入会议信息进入待处理列表，减少手工下载上传，符合N09“会议平台与日历自动接入”的定义和纳入标准。",
+      "alternative_requirement_ids": [
+        "N08"
+      ]
+    }
+  ],
+  "excluded_candidate_ids": [],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "mapping-v2",
+    "elapsed_ms": 2939,
+    "attempt_count": 1
+  }
+}

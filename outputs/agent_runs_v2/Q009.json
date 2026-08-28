@@ -1,0 +1,96 @@
+{
+  "question": "有没有用户希望自己配置纪要字段和模板？",
+  "plan": {
+    "route": "search",
+    "requirement_ids": [
+      "N10"
+    ],
+    "tool_calls": [
+      {
+        "tool_name": "search_evidence",
+        "operation": null,
+        "requirement_ids": [
+          "N10"
+        ],
+        "segments": [],
+        "value": null,
+        "query": "有没有用户希望自己配置纪要字段和模板？",
+        "top_k": 3
+      }
+    ],
+    "reasoning_summary": "问题询问用户是否表达过配置纪要字段和模板的需求，属于查证原声证据，因此选择search_evidence。"
+  },
+  "tool_results": [
+    {
+      "tool_name": "search_evidence",
+      "query": "有没有用户希望自己配置纪要字段和模板？",
+      "requirement_ids": [
+        "N10"
+      ],
+      "segments": [],
+      "top_k": 3,
+      "items": [
+        {
+          "requirement_id": "N10",
+          "requirement_name": "自定义模板、字段和工作流",
+          "interview_id": "INT-002",
+          "participant_id": "PM-02",
+          "segment": "产品经理",
+          "candidate_id": "CR-003",
+          "quote": "我们团队有一套自己的评审框架，除了结论和行动项，还会记模型指标、风险、外部依赖、是否需要灰度这些字段。通用纪要通常没有这些。我希望团队能自己配置模板和字段，而且不同会议可以套不同的规则。",
+          "start_char": 384,
+          "end_char": 477,
+          "retrieval_score": 25.0
+        },
+        {
+          "requirement_id": "N10",
+          "requirement_name": "自定义模板、字段和工作流",
+          "interview_id": "INT-011",
+          "participant_id": "UXR-02",
+          "segment": "用户研究员",
+          "candidate_id": "CR-001",
+          "quote": "我希望可以配置字段、顺序和必填规则，并把配置保存成团队模板。",
+          "start_char": 197,
+          "end_char": 227,
+          "retrieval_score": 17.0
+        },
+        {
+          "requirement_id": "N10",
+          "requirement_name": "自定义模板、字段和工作流",
+          "interview_id": "INT-008",
+          "participant_id": "CONSULT-02",
+          "segment": "咨询顾问",
+          "candidate_id": "CR-004",
+          "quote": "每个客户的交付模板都不一样。有的按部门写，有的按议题写，还有的必须区分事实、判断和建议。我们需要自定义字段、顺序和必填项，最好能把一套配置复制到同一项目的其他会议。",
+          "start_char": 562,
+          "end_char": 644,
+          "retrieval_score": 14.0
+        }
+      ]
+    }
+  ],
+  "answer": "检索到3条独立受访者证据：\n- PM-02（产品经理，INT-002，N10「自定义模板、字段和工作流」）：“我们团队有一套自己的评审框架，除了结论和行动项，还会记模型指标、风险、外部依赖、是否需要灰度这些字段。通用纪要通常没有这些。我希望团队能自己配置模板和字段，而且不同会议可以套不同的规则。”\n- UXR-02（用户研究员，INT-011，N10「自定义模板、字段和工作流」）：“我希望可以配置字段、顺序和必填规则，并把配置保存成团队模板。”\n- CONSULT-02（咨询顾问，INT-008，N10「自定义模板、字段和工作流」）：“每个客户的交付模板都不一样。有的按部门写，有的按议题写，还有的必须区分事实、判断和建议。我们需要自定义字段、顺序和必填项，最好能把一套配置复制到同一项目的其他会议。”",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 2165,
+    "attempt_count": 1
+  }
+}

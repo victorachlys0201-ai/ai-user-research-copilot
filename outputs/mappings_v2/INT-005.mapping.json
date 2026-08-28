@@ -1,0 +1,59 @@
+{
+  "interview_id": "INT-005",
+  "participant_id": "SALES-02",
+  "segment": "销售",
+  "source_prompt_version": "extraction-v2",
+  "mappings": [
+    {
+      "candidate_id": "CR-001",
+      "status": "assigned",
+      "requirement_id": "N01",
+      "reason": "候选明确要求区分不同发言人及其角色（客户、销售、主管），避免归属错误，符合N01定义和纳入条件。",
+      "alternative_requirement_ids": [
+        "N02"
+      ]
+    },
+    {
+      "candidate_id": "CR-002",
+      "status": "assigned",
+      "requirement_id": "N07",
+      "reason": "候选要求跟踪改进项完成情况并提醒，且与复盘关联，符合N07的提醒与进度跟踪定义。",
+      "alternative_requirement_ids": [
+        "N04"
+      ]
+    },
+    {
+      "candidate_id": "CR-003",
+      "status": "assigned",
+      "requirement_id": "N08",
+      "reason": "候选要求将改进项自动分发到客户档案和任务列表，属于同步至业务系统，符合N08定义。",
+      "alternative_requirement_ids": [
+        "N07"
+      ]
+    },
+    {
+      "candidate_id": "CR-004",
+      "status": "assigned",
+      "requirement_id": "N08",
+      "reason": "候选强调将会议确认的信息准确传递到原有系统，而非成为新系统，符合N08的同步至业务系统目标。",
+      "alternative_requirement_ids": [
+        "N07"
+      ]
+    },
+    {
+      "candidate_id": "CR-005",
+      "status": "unmatched",
+      "requirement_id": null,
+      "reason": "候选要求会议标题清晰易辨，属于界面展示偏好，不在现有标准需求范围内，且无具体用户任务对应。",
+      "alternative_requirement_ids": []
+    }
+  ],
+  "excluded_candidate_ids": [],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "mapping-v2",
+    "elapsed_ms": 3282,
+    "attempt_count": 1
+  }
+}

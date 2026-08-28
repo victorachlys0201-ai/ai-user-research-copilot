@@ -1,0 +1,661 @@
+{
+  "evaluation_method": "agent_query_cases_v1",
+  "case_count": 24,
+  "completed_count": 24,
+  "metrics": {
+    "route_accuracy": 1.0,
+    "route_correct": 24,
+    "tool_selection_accuracy": 1.0,
+    "tool_correct": 24,
+    "mean_requirement_recall": 0.9545,
+    "requirement_case_count": 22,
+    "deterministic_statistic_accuracy": 1.0,
+    "statistic_correct": 18,
+    "statistic_total": 18,
+    "rag_hit_at_3": 0.9167,
+    "rag_hit_count": 11,
+    "rag_case_total": 12,
+    "expected_participant_recall": 0.75,
+    "participant_hit": 6,
+    "participant_total": 8
+  },
+  "case_results": [
+    {
+      "case_id": "Q001",
+      "question": "行动项提取具体指什么？",
+      "status": "completed",
+      "expected_route": "direct",
+      "actual_route": "direct",
+      "route_correct": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N04"
+      ],
+      "actual_requirement_ids": [
+        "N04"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [],
+      "rag_hit_at_3": null
+    },
+    {
+      "case_id": "Q002",
+      "question": "访问权限和数据保留与删除有什么区别？",
+      "status": "completed",
+      "expected_route": "direct",
+      "actual_route": "direct",
+      "route_correct": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N11",
+        "N12"
+      ],
+      "actual_requirement_ids": [
+        "N11",
+        "N12"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [],
+      "rag_hit_at_3": null
+    },
+    {
+      "case_id": "Q003",
+      "question": "待归类是什么意思？",
+      "status": "completed",
+      "expected_route": "direct",
+      "actual_route": "direct",
+      "route_correct": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tools_correct": true,
+      "expected_requirement_ids": [],
+      "actual_requirement_ids": [],
+      "requirement_recall": 1.0,
+      "statistics_correct": [],
+      "rag_hit_at_3": null
+    },
+    {
+      "case_id": "Q004",
+      "question": "独立用户数和需求提及数有什么区别？",
+      "status": "completed",
+      "expected_route": "direct",
+      "actual_route": "direct",
+      "route_correct": true,
+      "expected_tools": [],
+      "actual_tools": [],
+      "tools_correct": true,
+      "expected_requirement_ids": [],
+      "actual_requirement_ids": [],
+      "requirement_recall": 1.0,
+      "statistics_correct": [],
+      "rag_hit_at_3": null
+    },
+    {
+      "case_id": "Q005",
+      "question": "有没有人希望会议结束后自动从日历和会议平台获取内容？",
+      "status": "completed",
+      "expected_route": "search",
+      "actual_route": "search",
+      "route_correct": true,
+      "expected_tools": [
+        "search_evidence"
+      ],
+      "actual_tools": [
+        "search_evidence"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N09"
+      ],
+      "actual_requirement_ids": [
+        "N09"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [],
+      "rag_hit_at_3": true
+    },
+    {
+      "case_id": "Q006",
+      "question": "谁担心客户会议的原始内容被无关人员看到？",
+      "status": "completed",
+      "expected_route": "search",
+      "actual_route": "search",
+      "route_correct": true,
+      "expected_tools": [
+        "search_evidence"
+      ],
+      "actual_tools": [
+        "search_evidence"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N11"
+      ],
+      "actual_requirement_ids": [
+        "N11"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [],
+      "rag_hit_at_3": true
+    },
+    {
+      "case_id": "Q007",
+      "question": "访谈中有没有跨多场会议搜索历史问题的需求？",
+      "status": "completed",
+      "expected_route": "search",
+      "actual_route": "search",
+      "route_correct": true,
+      "expected_tools": [
+        "search_evidence"
+      ],
+      "actual_tools": [
+        "search_evidence"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N06"
+      ],
+      "actual_requirement_ids": [
+        "N06"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [],
+      "rag_hit_at_3": true
+    },
+    {
+      "case_id": "Q008",
+      "question": "哪些反馈提到了专业术语或者中英文混合识别问题？",
+      "status": "completed",
+      "expected_route": "search",
+      "actual_route": "search",
+      "route_correct": true,
+      "expected_tools": [
+        "search_evidence"
+      ],
+      "actual_tools": [
+        "search_evidence"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N02"
+      ],
+      "actual_requirement_ids": [
+        "N02"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [],
+      "rag_hit_at_3": true
+    },
+    {
+      "case_id": "Q009",
+      "question": "有没有用户希望自己配置纪要字段和模板？",
+      "status": "completed",
+      "expected_route": "search",
+      "actual_route": "search",
+      "route_correct": true,
+      "expected_tools": [
+        "search_evidence"
+      ],
+      "actual_tools": [
+        "search_evidence"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N10"
+      ],
+      "actual_requirement_ids": [
+        "N10"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [],
+      "rag_hit_at_3": true
+    },
+    {
+      "case_id": "Q010",
+      "question": "哪些用户提到行动项记录下来以后还是没人跟进？",
+      "status": "completed",
+      "expected_route": "search",
+      "actual_route": "search",
+      "route_correct": true,
+      "expected_tools": [
+        "search_evidence"
+      ],
+      "actual_tools": [
+        "search_evidence"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N07"
+      ],
+      "actual_requirement_ids": [
+        "N04"
+      ],
+      "requirement_recall": 0.0,
+      "statistics_correct": [],
+      "rag_hit_at_3": false
+    },
+    {
+      "case_id": "Q011",
+      "question": "有多少名独立用户提到了行动项提取？",
+      "status": "completed",
+      "expected_route": "aggregate",
+      "actual_route": "aggregate",
+      "route_correct": true,
+      "expected_tools": [
+        "aggregate_requirements"
+      ],
+      "actual_tools": [
+        "aggregate_requirements"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N04"
+      ],
+      "actual_requirement_ids": [
+        "N04"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [
+        true
+      ],
+      "rag_hit_at_3": null
+    },
+    {
+      "case_id": "Q012",
+      "question": "说话人准确识别覆盖了多少受访者？",
+      "status": "completed",
+      "expected_route": "aggregate",
+      "actual_route": "aggregate",
+      "route_correct": true,
+      "expected_tools": [
+        "aggregate_requirements"
+      ],
+      "actual_tools": [
+        "aggregate_requirements"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N01"
+      ],
+      "actual_requirement_ids": [
+        "N01"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [
+        true
+      ],
+      "rag_hit_at_3": null
+    },
+    {
+      "case_id": "Q013",
+      "question": "有多少用户关注录音授权、数据保留或删除？",
+      "status": "completed",
+      "expected_route": "aggregate",
+      "actual_route": "aggregate",
+      "route_correct": true,
+      "expected_tools": [
+        "aggregate_requirements"
+      ],
+      "actual_tools": [
+        "aggregate_requirements"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N12"
+      ],
+      "actual_requirement_ids": [
+        "N12"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [
+        true
+      ],
+      "rag_hit_at_3": null
+    },
+    {
+      "case_id": "Q014",
+      "question": "产品经理群体中提及人数最多的需求是什么？",
+      "status": "completed",
+      "expected_route": "aggregate",
+      "actual_route": "aggregate",
+      "route_correct": true,
+      "expected_tools": [
+        "aggregate_requirements"
+      ],
+      "actual_tools": [
+        "aggregate_requirements"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N04",
+        "N08"
+      ],
+      "actual_requirement_ids": [
+        "N04",
+        "N08"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [
+        true
+      ],
+      "rag_hit_at_3": null
+    },
+    {
+      "case_id": "Q015",
+      "question": "销售群体中提及人数最多的需求是什么？",
+      "status": "completed",
+      "expected_route": "aggregate",
+      "actual_route": "aggregate",
+      "route_correct": true,
+      "expected_tools": [
+        "aggregate_requirements"
+      ],
+      "actual_tools": [
+        "aggregate_requirements"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N07",
+        "N08"
+      ],
+      "actual_requirement_ids": [
+        "N07",
+        "N08"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [
+        true
+      ],
+      "rag_hit_at_3": null
+    },
+    {
+      "case_id": "Q016",
+      "question": "咨询顾问群体中提及人数最多的需求是什么？",
+      "status": "completed",
+      "expected_route": "aggregate",
+      "actual_route": "aggregate",
+      "route_correct": true,
+      "expected_tools": [
+        "aggregate_requirements"
+      ],
+      "actual_tools": [
+        "aggregate_requirements"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N02",
+        "N05"
+      ],
+      "actual_requirement_ids": [
+        "N02",
+        "N05"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [
+        true
+      ],
+      "rag_hit_at_3": null
+    },
+    {
+      "case_id": "Q017",
+      "question": "用户研究员群体中提及人数最多的需求是什么？",
+      "status": "completed",
+      "expected_route": "aggregate",
+      "actual_route": "aggregate",
+      "route_correct": true,
+      "expected_tools": [
+        "aggregate_requirements"
+      ],
+      "actual_tools": [
+        "aggregate_requirements"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N02",
+        "N06",
+        "N12"
+      ],
+      "actual_requirement_ids": [
+        "N02",
+        "N06",
+        "N12"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [
+        true
+      ],
+      "rag_hit_at_3": null
+    },
+    {
+      "case_id": "Q018",
+      "question": "哪些需求都被4名独立用户提到？",
+      "status": "completed",
+      "expected_route": "aggregate",
+      "actual_route": "aggregate",
+      "route_correct": true,
+      "expected_tools": [
+        "aggregate_requirements"
+      ],
+      "actual_tools": [
+        "aggregate_requirements"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N02",
+        "N04",
+        "N05",
+        "N06",
+        "N08",
+        "N12"
+      ],
+      "actual_requirement_ids": [
+        "N02",
+        "N04",
+        "N05",
+        "N06",
+        "N08",
+        "N12"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [
+        true
+      ],
+      "rag_hit_at_3": null
+    },
+    {
+      "case_id": "Q019",
+      "question": "产品经理最常提到哪些需求？请同时给出原始证据。",
+      "status": "completed",
+      "expected_route": "combined",
+      "actual_route": "combined",
+      "route_correct": true,
+      "expected_tools": [
+        "aggregate_requirements",
+        "search_evidence"
+      ],
+      "actual_tools": [
+        "aggregate_requirements",
+        "search_evidence"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N04",
+        "N08"
+      ],
+      "actual_requirement_ids": [
+        "N04",
+        "N08"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [
+        true
+      ],
+      "rag_hit_at_3": true
+    },
+    {
+      "case_id": "Q020",
+      "question": "销售和用户研究员最常见的需求分别是什么？给出支持这些结论的访谈证据。",
+      "status": "completed",
+      "expected_route": "combined",
+      "actual_route": "combined",
+      "route_correct": true,
+      "expected_tools": [
+        "aggregate_requirements",
+        "search_evidence"
+      ],
+      "actual_tools": [
+        "aggregate_requirements",
+        "search_evidence"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N02",
+        "N06",
+        "N07",
+        "N08",
+        "N12"
+      ],
+      "actual_requirement_ids": [
+        "N02",
+        "N06",
+        "N07",
+        "N08",
+        "N12"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [
+        true,
+        true
+      ],
+      "rag_hit_at_3": true
+    },
+    {
+      "case_id": "Q021",
+      "question": "哪些用户群体关注数据保留与删除？每组有多少人，并给出证据。",
+      "status": "completed",
+      "expected_route": "combined",
+      "actual_route": "combined",
+      "route_correct": true,
+      "expected_tools": [
+        "aggregate_requirements",
+        "search_evidence"
+      ],
+      "actual_tools": [
+        "aggregate_requirements",
+        "search_evidence"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N12"
+      ],
+      "actual_requirement_ids": [
+        "N12"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [
+        true,
+        true,
+        true
+      ],
+      "rag_hit_at_3": true
+    },
+    {
+      "case_id": "Q022",
+      "question": "有多少用户要求结论能够追溯原文？他们具体怎么说？",
+      "status": "completed",
+      "expected_route": "combined",
+      "actual_route": "combined",
+      "route_correct": true,
+      "expected_tools": [
+        "aggregate_requirements",
+        "search_evidence"
+      ],
+      "actual_tools": [
+        "aggregate_requirements",
+        "search_evidence"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N05"
+      ],
+      "actual_requirement_ids": [
+        "N05"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [
+        true
+      ],
+      "rag_hit_at_3": true
+    },
+    {
+      "case_id": "Q023",
+      "question": "哪些用户希望把会议结果同步到外部业务系统？给出人数和证据。",
+      "status": "completed",
+      "expected_route": "combined",
+      "actual_route": "combined",
+      "route_correct": true,
+      "expected_tools": [
+        "aggregate_requirements",
+        "search_evidence"
+      ],
+      "actual_tools": [
+        "aggregate_requirements",
+        "search_evidence"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N08"
+      ],
+      "actual_requirement_ids": [
+        "N08"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [
+        true
+      ],
+      "rag_hit_at_3": true
+    },
+    {
+      "case_id": "Q024",
+      "question": "能否得出所有受访者都关注行动项提取的结论？请用数据和证据说明。",
+      "status": "completed",
+      "expected_route": "combined",
+      "actual_route": "combined",
+      "route_correct": true,
+      "expected_tools": [
+        "aggregate_requirements",
+        "search_evidence"
+      ],
+      "actual_tools": [
+        "aggregate_requirements",
+        "search_evidence"
+      ],
+      "tools_correct": true,
+      "expected_requirement_ids": [
+        "N04"
+      ],
+      "actual_requirement_ids": [
+        "N04"
+      ],
+      "requirement_recall": 1.0,
+      "statistics_correct": [
+        true,
+        true
+      ],
+      "rag_hit_at_3": true
+    }
+  ],
+  "limitations": [
+    "所有指标基于24条预置问题和12份合成访谈，不外推至真实业务环境。",
+    "路由由DeepSeek生成，统计和最终数字由确定性程序生成。",
+    "RAG Hit@3按每个需检索用例的前三条证据是否包含至少一个预期需求计算。"
+  ],
+  "test_set_version": "1.0",
+  "model": "deepseek-v4-flash",
+  "router_prompt_version": "agent-router-v1",
+  "run_failures": []
+}

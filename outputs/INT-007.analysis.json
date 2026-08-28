@@ -1,0 +1,100 @@
+{
+  "interview_id": "INT-007",
+  "participant_id": "CONSULT-01",
+  "segment": "咨询顾问",
+  "candidate_requirements": [
+    {
+      "candidate_id": "CR-001",
+      "description": "维护项目术语表，确保术语一致性",
+      "expression_type": "explicit",
+      "explanation": "受访者明确要求项目维护术语表，并标注不确定词供确认，以保证术语一致。",
+      "evidence": [
+        {
+          "quote": "最好能让项目先维护一份术语表，包括客户部门名、系统名和常用缩写。遇到不确定的词可以标出来让我们确认，确认过以后同一项目里尽量保持一致。",
+          "start_char": 232,
+          "end_char": 299,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-002",
+      "description": "按访谈类型生成适配的纪要结构",
+      "expression_type": "explicit",
+      "explanation": "受访者明确表示需要按访谈类型整理纪要，避免通用摘要丢失重要信息。",
+      "evidence": [
+        {
+          "quote": "高管访谈主要看目标、判断和优先级，技术访谈要记录现状、限制和依赖。如果都生成同一种通用摘要，会丢掉真正重要的信息。我希望它能按访谈类型整理，而不是每次让我从长摘要里重新挑。",
+          "start_char": 326,
+          "end_char": 412,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-003",
+      "description": "关键判断需能追溯到客户原话",
+      "expression_type": "explicit",
+      "explanation": "受访者明确要求关键判断能追溯到客户原话，确保报告中的引用真实可靠。",
+      "evidence": [
+        {
+          "quote": "最担心把顾问自己的解释写成客户事实。写报告时，每个关键判断都应该能回到具体客户的原话，尤其是带引号的内容。如果只是AI重新组织的一句话，就不能当成客户原声放进报告。",
+          "start_char": 439,
+          "end_char": 521,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-004",
+      "description": "跨访谈比较不同部门的观点，呈现共同点和冲突",
+      "expression_type": "explicit",
+      "explanation": "受访者明确希望跨访谈比较不同部门观点，并呈现共同点和冲突，而非平均化总结。",
+      "evidence": [
+        {
+          "quote": "很多结论要跨访谈比较。业务部门认为问题在流程，技术部门可能认为是权限配置。我希望搜索一个主题后，能同时看到不同部门的表达、共同点和冲突，而不是只给一个平均化总结。",
+          "start_char": 545,
+          "end_char": 626,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "CR-005",
+      "description": "AI辅助召回和整理跨访谈内容，但最终判断由顾问完成",
+      "expression_type": "mixed",
+      "explanation": "受访者隐含希望AI辅助召回和整理，但明确要求最终判断由顾问完成，体现了人机协作的需求。",
+      "evidence": [
+        {
+          "quote": "项目组每个人负责几场，先把重点贴到共享白板，再一起归类。这个过程有价值，但很耗时间，而且分类后经常忘记原话来自哪场访谈。AI可以先帮我们召回和整理，最后判断还是顾问来做。",
+          "start_char": 651,
+          "end_char": 736,
+          "speaker_role": "respondent",
+          "status": "valid",
+          "reason": "引用已在唯一一段受访者原文中精确定位。"
+        }
+      ],
+      "review_status": "pending"
+    }
+  ],
+  "blocked_requirement_count": 0,
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "prompt_version": "extraction-v2",
+    "elapsed_ms": 3993,
+    "attempt_count": 1
+  }
+}

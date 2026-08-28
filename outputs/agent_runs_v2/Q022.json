@@ -1,0 +1,139 @@
+{
+  "question": "有多少用户要求结论能够追溯原文？他们具体怎么说？",
+  "plan": {
+    "route": "combined",
+    "requirement_ids": [
+      "N05"
+    ],
+    "tool_calls": [
+      {
+        "tool_name": "aggregate_requirements",
+        "operation": "requirement_counts",
+        "requirement_ids": [
+          "N05"
+        ],
+        "segments": [],
+        "value": null,
+        "query": null,
+        "top_k": 3
+      },
+      {
+        "tool_name": "search_evidence",
+        "operation": null,
+        "requirement_ids": [
+          "N05"
+        ],
+        "segments": [],
+        "value": null,
+        "query": "有多少用户要求结论能够追溯原文？他们具体怎么说？",
+        "top_k": 12
+      }
+    ],
+    "reasoning_summary": "问题同时需要统计人数和原始表述，因此先统计N05的独立用户数，再检索相关原声。"
+  },
+  "tool_results": [
+    {
+      "tool_name": "aggregate_requirements",
+      "operation": "requirement_counts",
+      "items": [
+        {
+          "requirement_id": "N05",
+          "requirement_name": "结论与原文可追溯",
+          "distinct_participants": 4,
+          "mention_count": 4,
+          "coverage_numerator": 4,
+          "coverage_denominator": 12,
+          "coverage_rate": 0.3333
+        }
+      ],
+      "calculation_scope": {
+        "interviews": 12,
+        "participants": 12,
+        "review_policy": "为验证后端闭环，暂将证据有效的待审核候选视为demo已确认；正式产品必须由用户确认、修改或驳回。"
+      }
+    },
+    {
+      "tool_name": "search_evidence",
+      "query": "有多少用户要求结论能够追溯原文？他们具体怎么说？",
+      "requirement_ids": [
+        "N05"
+      ],
+      "segments": [],
+      "top_k": 12,
+      "items": [
+        {
+          "requirement_id": "N05",
+          "requirement_name": "结论与原文可追溯",
+          "interview_id": "INT-010",
+          "participant_id": "UXR-01",
+          "segment": "用户研究员",
+          "candidate_id": "CR-003",
+          "quote": "AI可以帮我先找候选主题，但任何洞察都必须链接到受访者原话和上下文。只给一句“用户认为配置复杂”是不够的，我需要知道是哪位用户、在什么任务里遇到、原话到底有多强烈。",
+          "start_char": 351,
+          "end_char": 433,
+          "retrieval_score": 14.0
+        },
+        {
+          "requirement_id": "N05",
+          "requirement_name": "结论与原文可追溯",
+          "interview_id": "INT-001",
+          "participant_id": "PM-01",
+          "segment": "产品经理",
+          "candidate_id": "CR-003",
+          "quote": "我希望点一下那条结论，就能回到当时的原话，最好还能看到前后几句。这样我跟研发解释“为什么要做”时，不用再把整段录音拖来拖去。",
+          "start_char": 533,
+          "end_char": 595,
+          "retrieval_score": 12.0
+        },
+        {
+          "requirement_id": "N05",
+          "requirement_name": "结论与原文可追溯",
+          "interview_id": "INT-007",
+          "participant_id": "CONSULT-01",
+          "segment": "咨询顾问",
+          "candidate_id": "CR-003",
+          "quote": "最担心把顾问自己的解释写成客户事实。写报告时，每个关键判断都应该能回到具体客户的原话，尤其是带引号的内容。如果只是AI重新组织的一句话，就不能当成客户原声放进报告。",
+          "start_char": 439,
+          "end_char": 521,
+          "retrieval_score": 9.0
+        },
+        {
+          "requirement_id": "N05",
+          "requirement_name": "结论与原文可追溯",
+          "interview_id": "INT-008",
+          "participant_id": "CONSULT-02",
+          "segment": "咨询顾问",
+          "candidate_id": "CR-002",
+          "quote": "我希望每条决策和争议都能展开原始发言和前后文，让我确认这是不是正式结论，而不是某个人随口提出的建议。",
+          "start_char": 297,
+          "end_char": 347,
+          "retrieval_score": 6.0
+        }
+      ]
+    }
+  ],
+  "answer": "N05「结论与原文可追溯」：4/12名，覆盖率33.3%，共4次有效提及。\n检索到4条独立受访者证据：\n- UXR-01（用户研究员，INT-010，N05「结论与原文可追溯」）：“AI可以帮我先找候选主题，但任何洞察都必须链接到受访者原话和上下文。只给一句“用户认为配置复杂”是不够的，我需要知道是哪位用户、在什么任务里遇到、原话到底有多强烈。”\n- PM-01（产品经理，INT-001，N05「结论与原文可追溯」）：“我希望点一下那条结论，就能回到当时的原话，最好还能看到前后几句。这样我跟研发解释“为什么要做”时，不用再把整段录音拖来拖去。”\n- CONSULT-01（咨询顾问，INT-007，N05「结论与原文可追溯」）：“最担心把顾问自己的解释写成客户事实。写报告时，每个关键判断都应该能回到具体客户的原话，尤其是带引号的内容。如果只是AI重新组织的一句话，就不能当成客户原声放进报告。”\n- CONSULT-02（咨询顾问，INT-008，N05「结论与原文可追溯」）：“我希望每条决策和争议都能展开原始发言和前后文，让我确认这是不是正式结论，而不是某个人随口提出的建议。”",
+  "data_scope": {
+    "interviews": 12,
+    "participants": 12,
+    "segments": {
+      "产品经理": 3,
+      "咨询顾问": 3,
+      "用户研究员": 3,
+      "销售": 3
+    },
+    "data_origin": "synthetic_demo"
+  },
+  "limitations": [
+    "结果基于12份合成访谈，不代表真实用户总体。",
+    "当前需求库使用synthetic_demo_auto_accept策略验证后端闭环。",
+    "当前有6条候选处于待归类。"
+  ],
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "router_prompt_version": "agent-router-v2",
+    "elapsed_ms": 2588,
+    "attempt_count": 1
+  }
+}
